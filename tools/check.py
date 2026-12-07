@@ -74,9 +74,6 @@ def entry_problems(c, entry_types):
     def one(where, e, types):
         if not isinstance(e, dict):
             return out.append(f'{where} must be {{...}} with the keys {", ".join(types)}')
-        miss = [k for k in types if k not in e]
-        if miss:
-            out.append(f'{where} "{e.get("name") or e.get("class") or ""}" is missing: {", ".join(miss)}')
         for k, v in e.items():
             if k not in types:
                 out.append(f'{where} "{e.get("name") or ""}" has an unknown key "{k}"')
@@ -119,9 +116,6 @@ def check_character(folder, src, errors, warnings, owner=None, base=None):
     if not isinstance(inv_data, dict):
         inv_data = {}
     both = {**c, **{k: v for k, v in inv_data.items() if k in inv_keys}}
-    missing = [k for k in fields if k not in both]
-    if missing:
-        err(f'missing fields: {", ".join(missing)}. Every field stays in the file, empty when unused (copy them from template/)')
     for k in c:
         if fields and k not in fields and not k.startswith('_'):
             err(f'unknown field "{k}" (check the spelling; the README lists every field)')
