@@ -140,16 +140,6 @@
       "tag": ""
     },
     {
-      "name": "Military Rank",
-      "kind": "background",
-      "text": "Soldiers loyal to your former organization recognize your authority; you can requisition simple gear and horses and enter friendly military camps and fortresses.",
-      "subclass": false,
-      "level": null,
-      "when": "",
-      "replaces": "",
-      "tag": ""
-    },
-    {
       "name": "Combat Superiority",
       "kind": "subclass",
       "text": "Maneuvers (one per attack): Precision Attack (add die to attack roll), Trip Attack (add die to damage; Large or smaller, STR save or prone), Menacing Attack (add die to damage; WIS save or frightened until end of your next turn).",
@@ -213,16 +203,5 @@
         }
       ]
     }
-  },
-  "favored_enemy": "",
-  "favored_terrain": "",
-  "appearance": {
-    "Age": "",
-    "Height": "",
-    "Weight": "",
-    "Eyes": "",
-    "Skin": "",
-    "Hair": ""
-  },
-  "backstory": ""
+  }
 }

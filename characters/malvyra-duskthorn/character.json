@@ -139,7 +139,7 @@
       "level": null,
       "when": "",
       "replaces": "Aura of Courage",
-      "tag": "W1"
+      "tag": "1"
     },
     {
       "name": "Hexblade's Curse",
@@ -149,7 +149,7 @@
       "level": null,
       "when": "",
       "replaces": "Improved Divine Smite",
-      "tag": "W1"
+      "tag": "1"
     },
     {
       "name": "Pact Magic",
@@ -159,7 +159,7 @@
       "level": null,
       "when": "",
       "replaces": "Cleansing Touch",
-      "tag": "W1"
+      "tag": "1"
     },
     {
       "name": "Fey Ancestry",
@@ -185,16 +185,6 @@
       "name": "Elven Accuracy",
       "kind": "racial feat",
       "text": "+1 Charisma. With advantage on a Dex, Int, Wis or Cha attack, reroll one die.",
-      "subclass": false,
-      "level": null,
-      "when": "",
-      "replaces": "",
-      "tag": ""
-    },
-    {
-      "name": "Shelter of the Faithful",
-      "kind": "background",
-      "text": "You and your companions get free healing and care at temples of your faith, and you can call on its priests for help.",
       "subclass": false,
       "level": null,
       "when": "",
@@ -315,16 +305,5 @@
         }
       ]
     }
-  },
-  "favored_enemy": "",
-  "favored_terrain": "",
-  "appearance": {
-    "Age": "",
-    "Height": "",
-    "Weight": "",
-    "Eyes": "",
-    "Skin": "",
-    "Hair": ""
-  },
-  "backstory": ""
+  }
 }
