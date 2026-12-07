@@ -20,9 +20,9 @@ A check runs on every push and lists anything that doesn't follow the format bel
 
 ## Format
 
-- **Every field stays in the file, and every entry in a list has every key.** Never delete a line. If you don't use something, leave it empty: `""` for text, `[]` for a list, `{}` for a group, `null` for a number you don't know yet, `false` for a yes/no.
+- The template lists every field and every key so you can see what exists. You may delete the ones you don't use, or leave them empty: `""` for text, `[]` for a list, `{}` for a group, `null` for a number you don't know yet, `false` for a yes/no. A missing or empty one means "not set".
 - JSON, two-space indent, UTF-8. Text goes in quotes (`"Fighter"`), numbers and `true`/`false`/`null` don't (`5`).
-- Fields and keys stay in the template's order. `template/` has every field. Each list there holds one example entry with every key: copy it for each entry you need, or delete it to leave the list empty `[]`. Replace every `[text in brackets]`; the check complains about any left.
+- Keep the template's order. Each list in `template/` holds one example entry with every key: copy it for each entry you need, or delete it to leave the list empty `[]`. Replace every `[text in brackets]`; the check complains about any left.
 
 ## Fields
 
@@ -98,7 +98,7 @@ A check runs on every push and lists anything that doesn't follow the format bel
 
 ## Entries in lists
 
-Every entry has all its keys, in this order. What you can put in each:
+Every key an entry can have, in order. Keys you don't use can be left out.
 
 **Class entry** (`classes`, multiclass only; list every class, the main one too)
 
