@@ -170,16 +170,6 @@
       "tag": ""
     },
     {
-      "name": "Heart of Darkness",
-      "kind": "background",
-      "text": "Common folk sense your burden and help you, and even fight beside you against the monster you hunt.",
-      "subclass": false,
-      "level": null,
-      "when": "",
-      "replaces": "",
-      "tag": ""
-    },
-    {
       "name": "Harrowing Event",
       "kind": "background",
       "text": "Your mother trapped you in the basement and tried to kill you.",
@@ -288,16 +278,5 @@
         }
       ]
     }
-  },
-  "favored_enemy": "",
-  "favored_terrain": "",
-  "appearance": {
-    "Age": "",
-    "Height": "",
-    "Weight": "",
-    "Eyes": "",
-    "Skin": "",
-    "Hair": ""
-  },
-  "backstory": ""
+  }
 }
