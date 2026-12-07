@@ -1,0 +1,228 @@
+{
+  "_help": "Polearm Master + Sentinel + Trip Attack lock. Point buy (27): STR 15, DEX 10, CON 15, INT 8, WIS 13, CHA 10. Race changed from Hobgoblin to Githyanki (+2 STR, +1 INT); the scores were left as they were. Feats: Polearm Master (4), Sentinel (6). Next: Slasher (8). HP uses average rolls.",
+  "name": "Gur",
+  "player": "Martín",
+  "status": "benched",
+  "status_note": "",
+  "class": "Fighter",
+  "subclass": "Battle Master",
+  "level": 6,
+  "classes": [],
+  "race": "Githyanki",
+  "background": "Soldier",
+  "alignment": "Lawful Evil",
+  "xp": "",
+  "scores": {
+    "STR": 17,
+    "DEX": 10,
+    "CON": 16,
+    "INT": 8,
+    "WIS": 13,
+    "CHA": 10
+  },
+  "skills": {
+    "proficient": [
+      "Athletics",
+      "Intimidation",
+      "Perception",
+      "Insight"
+    ],
+    "expertise": []
+  },
+  "saves": [],
+  "ac": 18,
+  "shield_bonus": "",
+  "init_bonus": 0,
+  "speed": "30 ft.",
+  "hp_max": 58,
+  "senses": "",
+  "check_bonus": {},
+  "proficiencies": {
+    "Armor": "All armor, shields",
+    "Weapons": "Simple and martial",
+    "Tools": "Dice set, smith's tools, vehicles (land)",
+    "Languages": "Common, Goblin"
+  },
+  "attacks": [
+    {
+      "name": "Glaive",
+      "ability": "STR",
+      "die": "1d10",
+      "type": "slashing",
+      "magic": 0,
+      "proficient": true,
+      "bonus": "",
+      "damage": "",
+      "notes": "Reach 10 ft., heavy, two-handed"
+    },
+    {
+      "name": "Glaive butt",
+      "ability": "STR",
+      "die": "1d4",
+      "type": "bludgeoning",
+      "magic": 0,
+      "proficient": true,
+      "bonus": "",
+      "damage": "",
+      "notes": "Bonus action after attacking with the glaive"
+    },
+    {
+      "name": "Javelin",
+      "ability": "STR",
+      "die": "1d6",
+      "type": "piercing",
+      "magic": 0,
+      "proficient": true,
+      "bonus": "",
+      "damage": "",
+      "notes": "Thrown 30/120 ft."
+    }
+  ],
+  "features": [
+    {
+      "name": "Fighting Style: Great Weapon Fighting",
+      "kind": "choice",
+      "text": "Reroll 1s and 2s on damage dice for two-handed or versatile melee weapons (glaive and glaive butt included).",
+      "subclass": false,
+      "level": null,
+      "when": "",
+      "replaces": "",
+      "tag": ""
+    },
+    {
+      "name": "Feat: Polearm Master",
+      "kind": "choice",
+      "text": "Bonus action after attacking with the glaive: butt attack (1d4). Reaction: opportunity attack when a creature enters your reach (10 ft.).",
+      "subclass": false,
+      "level": null,
+      "when": "",
+      "replaces": "",
+      "tag": ""
+    },
+    {
+      "name": "Feat: Sentinel",
+      "kind": "choice",
+      "text": "Hitting with an opportunity attack sets the target's speed to 0 this turn. Disengage doesn't stop your opportunity attacks. Reaction attack when a creature within 5 ft. attacks someone else.",
+      "subclass": false,
+      "level": null,
+      "when": "",
+      "replaces": "",
+      "tag": ""
+    },
+    {
+      "name": "Astral Knowledge",
+      "kind": "race",
+      "text": "After a long rest, gain one skill and one weapon or tool proficiency of your choice until your next long rest ends.",
+      "subclass": false,
+      "level": null,
+      "when": "",
+      "replaces": "",
+      "tag": ""
+    },
+    {
+      "name": "Githyanki Psionics",
+      "kind": "race",
+      "text": "Mage hand (invisible). Jump and misty step once each per long rest, no components. Wisdom (DC 12).",
+      "subclass": false,
+      "level": null,
+      "when": "",
+      "replaces": "",
+      "tag": ""
+    },
+    {
+      "name": "Psychic Resilience",
+      "kind": "race",
+      "text": "Resistance to psychic damage.",
+      "subclass": false,
+      "level": null,
+      "when": "",
+      "replaces": "",
+      "tag": ""
+    },
+    {
+      "name": "Military Rank",
+      "kind": "background",
+      "text": "Soldiers loyal to your former organization recognize your authority; you can requisition simple gear and horses and enter friendly military camps and fortresses.",
+      "subclass": false,
+      "level": null,
+      "when": "",
+      "replaces": "",
+      "tag": ""
+    },
+    {
+      "name": "Combat Superiority",
+      "kind": "subclass",
+      "text": "Maneuvers (one per attack): Precision Attack (add die to attack roll), Trip Attack (add die to damage; Large or smaller, STR save or prone), Menacing Attack (add die to damage; WIS save or frightened until end of your next turn).",
+      "subclass": true,
+      "level": 3,
+      "when": "",
+      "replaces": "",
+      "tag": ""
+    },
+    {
+      "name": "Student of War",
+      "kind": "subclass",
+      "text": "Proficiency with smith's tools.",
+      "subclass": true,
+      "level": 3,
+      "when": "",
+      "replaces": "",
+      "tag": ""
+    }
+  ],
+  "trackers": [
+    {
+      "name": "Jump (Githyanki Psionics)",
+      "uses": 1,
+      "recharge": "Long rest"
+    },
+    {
+      "name": "Misty Step (Githyanki Psionics)",
+      "uses": 1,
+      "recharge": "Long rest"
+    }
+  ],
+  "casting_ability": "WIS",
+  "cantrips_known": "",
+  "spells_known": "",
+  "spells": {
+    "prepared_note": "",
+    "list": {
+      "0": [
+        {
+          "name": "Mage Hand",
+          "prepared": false,
+          "always": false,
+          "ritual": false
+        }
+      ],
+      "1": [
+        {
+          "name": "Jump",
+          "prepared": false,
+          "always": false,
+          "ritual": false
+        }
+      ],
+      "2": [
+        {
+          "name": "Misty Step",
+          "prepared": false,
+          "always": false,
+          "ritual": false
+        }
+      ]
+    }
+  },
+  "favored_enemy": "",
+  "favored_terrain": "",
+  "appearance": {
+    "Age": "",
+    "Height": "",
+    "Weight": "",
+    "Eyes": "",
+    "Skin": "",
+    "Hair": ""
+  },
+  "backstory": ""
+}

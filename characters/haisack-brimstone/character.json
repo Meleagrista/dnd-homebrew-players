@@ -1,0 +1,303 @@
+{
+  "_help": "Blood Magic wizard 3, Reptilard (People of Malbral, homebrew), Haunted One. Scores already include the racial CON +2 and DEX +1. HP uses average rolls (6 + 4 + 4, +3 CON each level). AC 16 is Spiked Scales (13 + Dex), so mage armor adds nothing. Prepared (5): shield, magic missile, chromatic orb, shatter, misty step; find familiar and detect magic are cast as rituals from the spellbook. Burning hands, false life and absorb elements were picked by Claude. Survival comes from both the race and Haunted One, so Stealth replaces the duplicate.",
+  "name": "Haisack Brimstone",
+  "player": "Martín",
+  "status": "alive",
+  "status_note": "",
+  "class": "Wizard",
+  "subclass": "Blood Magic",
+  "level": 3,
+  "classes": [],
+  "race": "Reptilard (People of Malbral)",
+  "background": "Haunted One",
+  "alignment": "Neutral Good",
+  "xp": "",
+  "scores": {
+    "STR": 11,
+    "DEX": 16,
+    "CON": 16,
+    "INT": 14,
+    "WIS": 13,
+    "CHA": 8
+  },
+  "skills": {
+    "proficient": [
+      "Arcana",
+      "Investigation",
+      "Religion",
+      "Survival",
+      "Stealth"
+    ],
+    "expertise": []
+  },
+  "saves": [],
+  "ac": 16,
+  "shield_bonus": "",
+  "init_bonus": 0,
+  "speed": "30 ft., climb 30 ft.",
+  "hp_max": 20,
+  "senses": "Darkvision 60 ft.",
+  "check_bonus": {},
+  "proficiencies": {
+    "Armor": "None",
+    "Weapons": "Daggers, darts, slings, quarterstaffs, light crossbows, spears",
+    "Tools": "None",
+    "Languages": "Common, Reptilard, Abyssal, Deep Speech"
+  },
+  "attacks": [
+    {
+      "name": "Dagger",
+      "ability": "",
+      "die": "",
+      "type": "",
+      "magic": 0,
+      "proficient": true,
+      "bonus": "+5",
+      "damage": "1d4+3 piercing",
+      "notes": "Finesse, light; thrown 20/60 ft."
+    },
+    {
+      "name": "Fire Bolt",
+      "ability": "",
+      "die": "",
+      "type": "",
+      "magic": 0,
+      "proficient": true,
+      "bonus": "+4",
+      "damage": "1d10 fire",
+      "notes": "120 ft."
+    }
+  ],
+  "features": [
+    {
+      "name": "Spiked Scales",
+      "kind": "race",
+      "text": "Unarmored AC 13 + DEX; shields still apply.",
+      "subclass": false,
+      "level": null,
+      "when": "",
+      "replaces": "",
+      "tag": ""
+    },
+    {
+      "name": "Scurry",
+      "kind": "race",
+      "text": "Dash gives 60 extra feet instead of 30.",
+      "subclass": false,
+      "level": null,
+      "when": "",
+      "replaces": "",
+      "tag": ""
+    },
+    {
+      "name": "Children of the Canyon",
+      "kind": "race",
+      "text": "Spear and Survival proficiency.",
+      "subclass": false,
+      "level": null,
+      "when": "",
+      "replaces": "",
+      "tag": ""
+    },
+    {
+      "name": "Heat Adapted",
+      "kind": "race",
+      "text": "No saves against extreme heat.",
+      "subclass": false,
+      "level": null,
+      "when": "",
+      "replaces": "",
+      "tag": ""
+    },
+    {
+      "name": "Frugal",
+      "kind": "race",
+      "text": "Half the usual rations and water.",
+      "subclass": false,
+      "level": null,
+      "when": "",
+      "replaces": "",
+      "tag": ""
+    },
+    {
+      "name": "Blood Channeling",
+      "kind": "subclass",
+      "text": "Below max HP, your body is your focus. Swap a costly component for 1d10 necrotic per 50 gp (min 1d10); at 0 HP the spell fails, slot kept.",
+      "subclass": true,
+      "level": 2,
+      "when": "",
+      "replaces": "",
+      "tag": ""
+    },
+    {
+      "name": "Sanguine Burst",
+      "kind": "subclass",
+      "text": "1st level+ spell: take necrotic equal to its level to reroll up to 2 damage dice.",
+      "subclass": true,
+      "level": 2,
+      "when": "",
+      "replaces": "",
+      "tag": ""
+    },
+    {
+      "name": "Bond of Mutual Suffering",
+      "kind": "subclass",
+      "text": "Reaction when a creature you can see hits you with an attack: it takes damage equal to the damage you took. Not against constructs or undead. Once per short or long rest (twice from 14th level).",
+      "subclass": true,
+      "level": 6,
+      "when": "reaction",
+      "replaces": "",
+      "tag": ""
+    },
+    {
+      "name": "Glyph of Hemorrhaging",
+      "kind": "subclass",
+      "text": "When you damage a creature with a spell, curse it for 1 minute: it takes an extra 1d6 necrotic damage whenever it is hit by an attack. Constitution save against your spell save DC at the end of each of its turns ends it. Not on constructs or undead. Once per short or long rest.",
+      "subclass": true,
+      "level": 10,
+      "when": "",
+      "replaces": "",
+      "tag": ""
+    },
+    {
+      "name": "Thicker than Water",
+      "kind": "subclass",
+      "text": "When a spell or magical effect restores your hit points, regain extra hit points equal to your proficiency bonus. While concentrating on a spell, resistance to nonmagical bludgeoning, piercing and slashing damage.",
+      "subclass": true,
+      "level": 14,
+      "when": "",
+      "replaces": "",
+      "tag": ""
+    },
+    {
+      "name": "Heart of Darkness",
+      "kind": "background",
+      "text": "Common folk sense your burden and help you, and even fight beside you against the monster you hunt.",
+      "subclass": false,
+      "level": null,
+      "when": "",
+      "replaces": "",
+      "tag": ""
+    },
+    {
+      "name": "Harrowing Event",
+      "kind": "background",
+      "text": "Your mother trapped you in the basement and tried to kill you.",
+      "subclass": false,
+      "level": null,
+      "when": "",
+      "replaces": "",
+      "tag": ""
+    }
+  ],
+  "trackers": [
+    {
+      "name": "Arcane Recovery",
+      "uses": 1,
+      "recharge": "Long rest"
+    }
+  ],
+  "casting_ability": "",
+  "cantrips_known": "",
+  "spells_known": "",
+  "spells": {
+    "prepared_note": "",
+    "list": {
+      "0": [
+        {
+          "name": "Fire Bolt",
+          "prepared": false,
+          "always": false,
+          "ritual": false
+        },
+        {
+          "name": "Minor Illusion",
+          "prepared": false,
+          "always": false,
+          "ritual": false
+        },
+        {
+          "name": "Mind Sliver",
+          "prepared": false,
+          "always": false,
+          "ritual": false
+        }
+      ],
+      "1": [
+        {
+          "name": "Shield",
+          "prepared": true,
+          "always": false,
+          "ritual": false
+        },
+        {
+          "name": "Magic Missile",
+          "prepared": true,
+          "always": false,
+          "ritual": false
+        },
+        {
+          "name": "Chromatic Orb",
+          "prepared": true,
+          "always": false,
+          "ritual": false
+        },
+        {
+          "name": "Find Familiar",
+          "prepared": false,
+          "always": false,
+          "ritual": true
+        },
+        {
+          "name": "Detect Magic",
+          "prepared": false,
+          "always": false,
+          "ritual": true
+        },
+        {
+          "name": "Burning Hands",
+          "prepared": false,
+          "always": false,
+          "ritual": false
+        },
+        {
+          "name": "False Life",
+          "prepared": false,
+          "always": false,
+          "ritual": false
+        },
+        {
+          "name": "Absorb Elements",
+          "prepared": false,
+          "always": false,
+          "ritual": false
+        }
+      ],
+      "2": [
+        {
+          "name": "Shatter",
+          "prepared": true,
+          "always": false,
+          "ritual": false
+        },
+        {
+          "name": "Misty Step",
+          "prepared": true,
+          "always": false,
+          "ritual": false
+        }
+      ]
+    }
+  },
+  "favored_enemy": "",
+  "favored_terrain": "",
+  "appearance": {
+    "Age": "",
+    "Height": "",
+    "Weight": "",
+    "Eyes": "",
+    "Skin": "",
+    "Hair": ""
+  },
+  "backstory": ""
+}

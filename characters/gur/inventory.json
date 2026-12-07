@@ -1,0 +1,32 @@
+{
+  "coins": {
+    "cp": 0,
+    "sp": 0,
+    "ep": 0,
+    "gp": 10,
+    "pp": 0
+  },
+  "equipment": [
+    "Plate armor",
+    "Glaive",
+    "Javelins (4)",
+    "Smith's tools",
+    "Dice set",
+    "Insignia of rank",
+    "Trophy from a fallen enemy",
+    "Explorer's pack",
+    "Common clothes"
+  ],
+  "worn": {
+    "Head": "",
+    "Amulet": "",
+    "Cloak": "",
+    "Armour": "Plate armor",
+    "Arms": "",
+    "Belt": "",
+    "Ring1": "",
+    "Ring2": "",
+    "Boots": ""
+  },
+  "magic_items": []
+}
