@@ -1,0 +1,40 @@
+{
+  "coins": {
+    "cp": 0,
+    "sp": 1,
+    "ep": 0,
+    "gp": 0,
+    "pp": 0
+  },
+  "equipment": [
+    "Dagger",
+    "Arcane focus",
+    "Spellbook",
+    "Explorer's pack",
+    "Chest",
+    "Crowbar",
+    "Hammer",
+    "Three wooden stakes",
+    "Holy symbol",
+    "Flask of holy water",
+    "Manacles",
+    "Steel mirror",
+    "Flask of oil",
+    "Tinderbox",
+    "Three torches",
+    "An old key",
+    "Common clothes"
+  ],
+  "worn": {
+    "Head": "",
+    "Amulet": "",
+    "Cloak": "",
+    "Armour": "None (Natural Armor)",
+    "Arms": "",
+    "Belt": "",
+    "Ring1": "",
+    "Ring2": "",
+    "Boots": ""
+  },
+  "magic_items": []
+}

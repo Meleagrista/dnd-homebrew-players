@@ -1,0 +1,609 @@
+{
+ "classes": {
+  "Barbarian": [
+   "Path of Wild Magic",
+   "Path of the Ancestral Guardian",
+   "Path of the Battlerager",
+   "Path of the Beast",
+   "Path of the Berserker",
+   "Path of the Giant",
+   "Path of the Storm Herald",
+   "Path of the Totem Warrior",
+   "Path of the Zealot"
+  ],
+  "Bard": [
+   "College of Creation",
+   "College of Eloquence",
+   "College of Glamour",
+   "College of Lore",
+   "College of Spirits",
+   "College of Swords",
+   "College of Valor",
+   "College of Whispers"
+  ],
+  "Cleric": [
+   "Arcana Domain",
+   "Death Domain",
+   "Forge Domain",
+   "Grave Domain",
+   "Knowledge Domain",
+   "Life Domain",
+   "Light Domain",
+   "Nature Domain",
+   "Order Domain",
+   "Peace Domain",
+   "Tempest Domain",
+   "Trickery Domain",
+   "Twilight Domain",
+   "War Domain"
+  ],
+  "Druid": [
+   "Circle of Dreams",
+   "Circle of Spores",
+   "Circle of Stars",
+   "Circle of Wildfire",
+   "Circle of the Land",
+   "Circle of the Moon",
+   "Circle of the Shepherd"
+  ],
+  "Fighter": [
+   "Arcane Archer",
+   "Battle Master",
+   "Cavalier",
+   "Champion",
+   "Drakkar Knight",
+   "Echo Knight",
+   "Eldritch Knight",
+   "Psi Warrior",
+   "Purple Dragon Knight",
+   "Rune Knight",
+   "Samurai"
+  ],
+  "Monk": [
+   "Way of Mercy",
+   "Way of Shadow",
+   "Way of the Ascendant Dragon",
+   "Way of the Astral Self",
+   "Way of the Drunken Master",
+   "Way of the Four Elements",
+   "Way of the Kensei",
+   "Way of the Long Death",
+   "Way of the Open Hand",
+   "Way of the Sun Soul"
+  ],
+  "Paladin": [
+   "Oath of Conquest",
+   "Oath of Devotion",
+   "Oath of Glory",
+   "Oath of Redemption",
+   "Oath of Vengeance",
+   "Oath of the Ancients",
+   "Oath of the Crown",
+   "Oath of the Reaper",
+   "Oath of the Watchers",
+   "Oathbreaker"
+  ],
+  "Ranger": [
+   "Beast Master",
+   "Drakewarden",
+   "Fey Wanderer",
+   "Gloom Stalker",
+   "Horizon Walker",
+   "Hunter",
+   "Monster Slayer",
+   "Swarmkeeper"
+  ],
+  "Rogue": [
+   "Arcane Trickster",
+   "Assassin",
+   "Inquisitive",
+   "Mastermind",
+   "Phantom",
+   "Scout",
+   "Soulknife",
+   "Swashbuckler",
+   "Thief"
+  ],
+  "Sorcerer": [
+   "Aberrant Mind",
+   "Clockwork Soul",
+   "Divine Soul",
+   "Draconic Bloodline",
+   "Lunar Sorcery",
+   "Shadow Magic",
+   "Storm Sorcery",
+   "Wild Magic"
+  ],
+  "Warlock": [
+   "The Archfey",
+   "The Celestial",
+   "The Fathomless",
+   "The Fiend",
+   "The Genie",
+   "The Great Old One",
+   "The Hexblade",
+   "The Soul Collector",
+   "The Undead",
+   "The Undying"
+  ],
+  "Wizard": [
+   "Bladesinging",
+   "Blood Magic",
+   "Chronurgy Magic",
+   "Graviturgy Magic",
+   "Order of Scribes",
+   "School of Abjuration",
+   "School of Conjuration",
+   "School of Divination",
+   "School of Enchantment",
+   "School of Evocation",
+   "School of Illusion",
+   "School of Necromancy",
+   "School of Transmutation",
+   "War Magic"
+  ],
+  "Artificer": [
+   "Alchemist",
+   "Armorer",
+   "Artillerist",
+   "Battle Smith"
+  ]
+ },
+ "races": [
+  "Chromatic Dragonborn",
+  "Dark Elf (Drow)",
+  "Dragonborn",
+  "Dragonborn (Draconblood)",
+  "Dragonborn (Ravenite)",
+  "Dragonborn/Chromatic Dragonborn",
+  "Dragonborn/Draconblood",
+  "Dragonborn/Gem Dragonborn",
+  "Dragonborn/Metallic Dragonborn",
+  "Dragonborn/Ravenite",
+  "Dragonborn: Chromatic Dragonborn",
+  "Dragonborn: Draconblood",
+  "Dragonborn: Gem Dragonborn",
+  "Dragonborn: Metallic Dragonborn",
+  "Dragonborn: Ravenite",
+  "Dwarf",
+  "Dwarf/Hill Dwarf",
+  "Dwarf/Mountain Dwarf",
+  "Dwarf: Hill Dwarf",
+  "Dwarf: Mountain Dwarf",
+  "Elf",
+  "Elf/Dark Elf (Drow)",
+  "Elf/High Elf",
+  "Elf/Pallid Elf",
+  "Elf/Wood Elf",
+  "Elf: Dark Elf (Drow)",
+  "Elf: High Elf",
+  "Elf: Pallid Elf",
+  "Elf: Wood Elf",
+  "Forest Gnome",
+  "Gem Dragonborn",
+  "Ghostwise Halfling",
+  "Githyanki",
+  "Gnome",
+  "Gnome/Forest Gnome",
+  "Gnome/Rock Gnome",
+  "Gnome: Forest Gnome",
+  "Gnome: Rock Gnome",
+  "Half-Elf",
+  "Half-Elf/Variant Half-Elf",
+  "Half-Elf: Variant Half-Elf",
+  "Half-Orc",
+  "Halfling",
+  "Halfling/Ghostwise Halfling",
+  "Halfling/Lightfoot Halfling",
+  "Halfling/Lotusden Halfling",
+  "Halfling/Stout Halfling",
+  "Halfling: Ghostwise Halfling",
+  "Halfling: Lightfoot Halfling",
+  "Halfling: Lotusden Halfling",
+  "Halfling: Stout Halfling",
+  "Harpy",
+  "Harpy (Concaw)",
+  "Harpy (Honhoot)",
+  "Harpy (Spellsong)",
+  "Harpy (Warwing)",
+  "Harpy/Concaw",
+  "Harpy/Honhoot",
+  "Harpy/Spellsong",
+  "Harpy/Warwing",
+  "Harpy: Concaw",
+  "Harpy: Honhoot",
+  "Harpy: Spellsong",
+  "Harpy: Warwing",
+  "High Elf",
+  "Hill Dwarf",
+  "Hobgoblin",
+  "Human",
+  "Human/Variant Human",
+  "Human: Variant Human",
+  "Lightfoot Halfling",
+  "Lotusden Halfling",
+  "Metallic Dragonborn",
+  "Mountain Dwarf",
+  "Pallid Elf",
+  "Reptilard",
+  "Reptilard (People of Malbral)",
+  "Reptilard (People of Zarar Als)",
+  "Reptilard/People of Malbral",
+  "Reptilard/People of Zarar Als",
+  "Reptilard: People of Malbral",
+  "Reptilard: People of Zarar Als",
+  "Rock Gnome",
+  "Satyr",
+  "Steppe Kobold",
+  "Steppe Orc",
+  "Stout Halfling",
+  "Tiefling",
+  "Tiefling (Bloodline of Asmodeus)",
+  "Tiefling (Bloodline of Baalzebul)",
+  "Tiefling (Bloodline of Dispater)",
+  "Tiefling (Bloodline of Fierna)",
+  "Tiefling (Bloodline of Glasya)",
+  "Tiefling (Bloodline of Levistus)",
+  "Tiefling (Bloodline of Mammon)",
+  "Tiefling (Bloodline of Mephistopheles)",
+  "Tiefling (Bloodline of Zariel)",
+  "Tiefling/Bloodline of Asmodeus",
+  "Tiefling/Bloodline of Baalzebul",
+  "Tiefling/Bloodline of Dispater",
+  "Tiefling/Bloodline of Fierna",
+  "Tiefling/Bloodline of Glasya",
+  "Tiefling/Bloodline of Levistus",
+  "Tiefling/Bloodline of Mammon",
+  "Tiefling/Bloodline of Mephistopheles",
+  "Tiefling/Bloodline of Zariel",
+  "Tiefling/Variant Tiefling",
+  "Tiefling: Bloodline of Asmodeus",
+  "Tiefling: Bloodline of Baalzebul",
+  "Tiefling: Bloodline of Dispater",
+  "Tiefling: Bloodline of Fierna",
+  "Tiefling: Bloodline of Glasya",
+  "Tiefling: Bloodline of Levistus",
+  "Tiefling: Bloodline of Mammon",
+  "Tiefling: Bloodline of Mephistopheles",
+  "Tiefling: Bloodline of Zariel",
+  "Tiefling: Variant Tiefling",
+  "Variant Half-Elf",
+  "Variant Human",
+  "Variant Tiefling",
+  "Wood Elf"
+ ],
+ "backgrounds": [
+  "Acolyte",
+  "Astral Drifter",
+  "Athlete",
+  "Azorius Functionary",
+  "Boros Legionnaire",
+  "Celebrity Adventurer's Scion",
+  "Charlatan",
+  "City Watch",
+  "Clan Crafter",
+  "Cloistered Scholar",
+  "Courtier",
+  "Criminal",
+  "Dimir Operative",
+  "Entertainer",
+  "Faceless",
+  "Faction Agent",
+  "Failed Merchant",
+  "Far Traveler",
+  "Feylost",
+  "Fisher",
+  "Folk Hero",
+  "Gambler",
+  "Gate Warden",
+  "Giant Foundling",
+  "Golgari Agent",
+  "Grinner",
+  "Gruul Anarch",
+  "Guild Artisan",
+  "Haunted One",
+  "Hermit",
+  "House Agent",
+  "Inheritor",
+  "Izzet Engineer",
+  "Knight of Solamnia",
+  "Knight of the Order",
+  "Lorehold Student",
+  "Mage of High Sorcery",
+  "Marine",
+  "Mercenary Veteran",
+  "Noble",
+  "Orzhov Representative",
+  "Outlander",
+  "Plaintiff",
+  "Planar Philosopher",
+  "Prismari Student",
+  "Quandrix Student",
+  "Rakdos Cultist",
+  "Rewarded",
+  "Rival Intern",
+  "Ruined",
+  "Rune Carver",
+  "Sage",
+  "Sailor",
+  "Selesnya Initiate",
+  "Shipwright",
+  "Silverquill Student",
+  "Simic Scientist",
+  "Smuggler",
+  "Soldier",
+  "Urban Bounty Hunter",
+  "Urchin",
+  "Uthgardt Tribe Member",
+  "Volstrucker Agent",
+  "Waterdhavian Noble",
+  "Wildspacer",
+  "Witchlight Hand",
+  "Witherbloom Student"
+ ],
+ "skills": [
+  "Acrobatics",
+  "Animal Handling",
+  "Arcana",
+  "Athletics",
+  "Deception",
+  "History",
+  "Insight",
+  "Intimidation",
+  "Investigation",
+  "Medicine",
+  "Nature",
+  "Perception",
+  "Performance",
+  "Persuasion",
+  "Religion",
+  "Sleight of Hand",
+  "Stealth",
+  "Survival"
+ ],
+ "alignments": [
+  "Lawful Good",
+  "Neutral Good",
+  "Chaotic Good",
+  "Lawful Neutral",
+  "True Neutral",
+  "Chaotic Neutral",
+  "Lawful Evil",
+  "Neutral Evil",
+  "Chaotic Evil",
+  "Unaligned"
+ ],
+ "fields": {
+  "name": [
+   "string"
+  ],
+  "player": [
+   "string"
+  ],
+  "status": [
+   "string"
+  ],
+  "status_note": [
+   "string"
+  ],
+  "class": [
+   "string"
+  ],
+  "subclass": [
+   "string"
+  ],
+  "level": [
+   "number"
+  ],
+  "classes": [
+   "list"
+  ],
+  "race": [
+   "string"
+  ],
+  "background": [
+   "string"
+  ],
+  "alignment": [
+   "string"
+  ],
+  "xp": [
+   "number",
+   "string"
+  ],
+  "scores": [
+   "object"
+  ],
+  "skills": [
+   "object"
+  ],
+  "saves": [
+   "list"
+  ],
+  "ac": [
+   "null",
+   "number"
+  ],
+  "shield_bonus": [
+   "number",
+   "string"
+  ],
+  "init_bonus": [
+   "number"
+  ],
+  "speed": [
+   "string"
+  ],
+  "hp_max": [
+   "null",
+   "number"
+  ],
+  "senses": [
+   "string"
+  ],
+  "check_bonus": [
+   "object"
+  ],
+  "proficiencies": [
+   "object"
+  ],
+  "attacks": [
+   "list"
+  ],
+  "features": [
+   "list"
+  ],
+  "trackers": [
+   "list"
+  ],
+  "casting_ability": [
+   "string"
+  ],
+  "cantrips_known": [
+   "number",
+   "string"
+  ],
+  "spells_known": [
+   "number",
+   "string"
+  ],
+  "spells": [
+   "object"
+  ],
+  "favored_enemy": [
+   "string"
+  ],
+  "favored_terrain": [
+   "string"
+  ],
+  "appearance": [
+   "object"
+  ],
+  "backstory": [
+   "string"
+  ],
+  "coins": [
+   "object"
+  ],
+  "equipment": [
+   "list"
+  ],
+  "worn": [
+   "object"
+  ],
+  "magic_items": [
+   "list"
+  ]
+ },
+ "inventory": [
+  "coins",
+  "equipment",
+  "worn",
+  "magic_items"
+ ],
+ "entries": {
+  "classes": {
+   "class": [
+    "string"
+   ],
+   "level": [
+    "number"
+   ],
+   "subclass": [
+    "string"
+   ]
+  },
+  "attacks": {
+   "name": [
+    "string"
+   ],
+   "ability": [
+    "string"
+   ],
+   "die": [
+    "string"
+   ],
+   "type": [
+    "string"
+   ],
+   "magic": [
+    "number"
+   ],
+   "proficient": [
+    "boolean"
+   ],
+   "bonus": [
+    "string"
+   ],
+   "damage": [
+    "string"
+   ],
+   "notes": [
+    "string"
+   ]
+  },
+  "features": {
+   "name": [
+    "string"
+   ],
+   "kind": [
+    "string"
+   ],
+   "text": [
+    "string"
+   ],
+   "subclass": [
+    "boolean"
+   ],
+   "level": [
+    "null",
+    "number"
+   ],
+   "when": [
+    "string"
+   ],
+   "replaces": [
+    "string"
+   ],
+   "tag": [
+    "string"
+   ]
+  },
+  "trackers": {
+   "name": [
+    "string"
+   ],
+   "uses": [
+    "number"
+   ],
+   "recharge": [
+    "string"
+   ]
+  },
+  "magic_items": {
+   "name": [
+    "string"
+   ],
+   "text": [
+    "string"
+   ],
+   "attuned": [
+    "boolean"
+   ]
+  },
+  "spell": {
+   "name": [
+    "string"
+   ],
+   "prepared": [
+    "boolean"
+   ],
+   "always": [
+    "boolean"
+   ],
+   "ritual": [
+    "boolean"
+   ]
+  }
+ }
+}

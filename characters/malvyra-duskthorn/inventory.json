@@ -1,0 +1,32 @@
+{
+  "coins": {
+    "cp": 0,
+    "sp": 0,
+    "ep": 0,
+    "gp": 15,
+    "pp": 0
+  },
+  "equipment": [
+    "Plate armor",
+    "Shield with holy symbol",
+    "Longsword",
+    "Javelins (5)",
+    "Prayer book",
+    "Incense (5 sticks)",
+    "Vestments",
+    "Common clothes",
+    "Priest's pack"
+  ],
+  "worn": {
+    "Head": "",
+    "Amulet": "",
+    "Cloak": "",
+    "Armour": "Plate armor",
+    "Arms": "",
+    "Belt": "",
+    "Ring1": "",
+    "Ring2": "",
+    "Boots": ""
+  },
+  "magic_items": []
+}

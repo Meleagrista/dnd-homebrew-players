@@ -1,0 +1,19 @@
+# Checks every character file after each change (push or pull request) and shows a red cross if one is broken.
+# It only reports: it never blocks anyone. See tools/check.py.
+name: Check characters
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+      - run: python3 tools/check.py

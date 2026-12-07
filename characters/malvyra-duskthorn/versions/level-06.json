@@ -1,0 +1,365 @@
+{
+  "_help": "Crit-smite build, called Mal for short. Point buy (27): STR 13, DEX 10, CON 14, INT 8, WIS 12, CHA 15, then Half-Elf +2 CHA, +1 CON, +1 WIS. Elven Accuracy at Paladin 4 (+1 CHA). Order: Paladin 1, Hexblade 1, then Paladin. HP uses average rolls. Strength 13 is the multiclass minimum. AC 18 is plate; the shield's +2 is in shield_bonus (the square next to AC). Two-handed longsword with Great Weapon Fighting. Hexblade features replace the printed boxes she has not earned yet (Aura of Courage, Improved Divine Smite, Cleansing Touch), tagged W1. A greatsword has the two-handed property, so Hex Warrior would not give it Charisma.",
+  "_version": {
+    "level": 6,
+    "note": "First sheet",
+    "date": "2026-12-05"
+  },
+  "name": "Malvyra Duskthorn",
+  "player": "Martín",
+  "status": "alive",
+  "status_note": "",
+  "class": "Paladin",
+  "subclass": "Oath of Vengeance",
+  "level": 5,
+  "classes": [
+    {
+      "class": "Paladin",
+      "level": 5,
+      "subclass": "Oath of Vengeance"
+    },
+    {
+      "class": "Warlock",
+      "level": 1,
+      "subclass": "Hexblade"
+    }
+  ],
+  "race": "Variant Half-Elf",
+  "background": "Acolyte",
+  "alignment": "Lawful Evil",
+  "xp": "",
+  "scores": {
+    "STR": 13,
+    "DEX": 10,
+    "CON": 15,
+    "INT": 8,
+    "WIS": 13,
+    "CHA": 18
+  },
+  "skills": {
+    "proficient": [
+      "Athletics",
+      "Persuasion",
+      "Insight",
+      "Religion"
+    ],
+    "expertise": []
+  },
+  "saves": [],
+  "ac": 18,
+  "shield_bonus": "+2",
+  "init_bonus": 0,
+  "speed": "30 ft.",
+  "hp_max": 51,
+  "senses": "Darkvision 60 ft.",
+  "check_bonus": {},
+  "proficiencies": {
+    "Armor": "All armor, shields",
+    "Weapons": "Simple and martial",
+    "Tools": "",
+    "Languages": "Common, Elvish, Undercommon, Celestial, Infernal"
+  },
+  "attacks": [
+    {
+      "name": "Longsword (2 hands)",
+      "ability": "",
+      "die": "",
+      "type": "",
+      "magic": 0,
+      "proficient": true,
+      "bonus": "+7",
+      "damage": "1d10+4 slashing",
+      "notes": "Charisma (Hex Warrior), Great Weapon Fighting"
+    },
+    {
+      "name": "Longsword (1 hand)",
+      "ability": "",
+      "die": "",
+      "type": "",
+      "magic": 0,
+      "proficient": true,
+      "bonus": "+7",
+      "damage": "1d8+4 slashing",
+      "notes": "Shield in the other hand"
+    },
+    {
+      "name": "Divine Smite",
+      "ability": "",
+      "die": "",
+      "type": "",
+      "magic": 0,
+      "proficient": true,
+      "bonus": "on hit",
+      "damage": "+2d8 radiant",
+      "notes": "+1d8 per slot level above 1st, +1d8 vs. undead and fiends; doubled on a crit"
+    },
+    {
+      "name": "Eldritch Blast",
+      "ability": "",
+      "die": "",
+      "type": "",
+      "magic": 0,
+      "proficient": true,
+      "bonus": "+7",
+      "damage": "1d10 force",
+      "notes": "Cantrip, 120 ft."
+    }
+  ],
+  "features": [
+    {
+      "name": "Fighting Style: Great Weapon Fighting",
+      "kind": "choice",
+      "text": "Reroll 1s and 2s on damage dice for two-handed or versatile melee weapons held in two hands.",
+      "subclass": false,
+      "level": null,
+      "when": "",
+      "replaces": "",
+      "tag": ""
+    },
+    {
+      "name": "Channel Divinity: Abjure Enemy",
+      "kind": "subclass",
+      "text": "Action, 60 ft.: Wisdom save (DC 15) or frightened with speed 0 for 1 minute (disadvantage for fiends and undead). On a success, half speed.",
+      "subclass": true,
+      "level": 3,
+      "when": "",
+      "replaces": "",
+      "tag": ""
+    },
+    {
+      "name": "Channel Divinity: Vow of Enmity",
+      "kind": "subclass",
+      "text": "Bonus action: advantage on attacks against one creature within 10 ft. for 1 minute.",
+      "subclass": true,
+      "level": 3,
+      "when": "",
+      "replaces": "",
+      "tag": ""
+    },
+    {
+      "name": "Hex Warrior",
+      "kind": "choice",
+      "text": "After a long rest, touch a proficient weapon without the two-handed property: it uses Charisma for attack and damage.",
+      "subclass": false,
+      "level": null,
+      "when": "",
+      "replaces": "Aura of Courage",
+      "tag": "W1"
+    },
+    {
+      "name": "Hexblade's Curse",
+      "kind": "choice",
+      "text": "Bonus action, 30 ft., 1 minute: +3 damage, crit on 19-20, regain 5 HP if it dies. Once per short rest.",
+      "subclass": false,
+      "level": null,
+      "when": "",
+      "replaces": "Improved Divine Smite",
+      "tag": "W1"
+    },
+    {
+      "name": "Pact Magic",
+      "kind": "choice",
+      "text": "One 1st-level slot, regained on a short rest. Casts your spells or fuels Divine Smite.",
+      "subclass": false,
+      "level": null,
+      "when": "",
+      "replaces": "Cleansing Touch",
+      "tag": "W1"
+    },
+    {
+      "name": "Fey Ancestry",
+      "kind": "race",
+      "text": "Advantage on saves against being charmed; immune to magical sleep.",
+      "subclass": false,
+      "level": null,
+      "when": "",
+      "replaces": "",
+      "tag": ""
+    },
+    {
+      "name": "Drow Magic",
+      "kind": "race",
+      "text": "Dancing lights; faerie fire (3rd) and darkness (5th) once each per long rest (Charisma).",
+      "subclass": false,
+      "level": null,
+      "when": "",
+      "replaces": "",
+      "tag": ""
+    },
+    {
+      "name": "Elven Accuracy",
+      "kind": "racial feat",
+      "text": "+1 Charisma. With advantage on a Dex, Int, Wis or Cha attack, reroll one die.",
+      "subclass": false,
+      "level": null,
+      "when": "",
+      "replaces": "",
+      "tag": ""
+    },
+    {
+      "name": "Shelter of the Faithful",
+      "kind": "background",
+      "text": "You and your companions get free healing and care at temples of your faith, and you can call on its priests for help.",
+      "subclass": false,
+      "level": null,
+      "when": "",
+      "replaces": "",
+      "tag": ""
+    }
+  ],
+  "trackers": [
+    {
+      "name": "Hexblade's Curse",
+      "uses": 1,
+      "recharge": "Short rest"
+    },
+    {
+      "name": "Pact slot (1st)",
+      "uses": 1,
+      "recharge": "Short rest"
+    },
+    {
+      "name": "Faerie Fire (Drow Magic)",
+      "uses": 1,
+      "recharge": "Long rest"
+    },
+    {
+      "name": "Darkness (Drow Magic)",
+      "uses": 1,
+      "recharge": "Long rest"
+    }
+  ],
+  "casting_ability": "CHA",
+  "cantrips_known": "",
+  "spells_known": "",
+  "spells": {
+    "prepared_note": "Paladin: prepare 6 (CHA + half paladin level). Warlock: 2 cantrips and 2 spells known.",
+    "list": {
+      "0": [
+        {
+          "name": "Eldritch Blast",
+          "prepared": false,
+          "always": false,
+          "ritual": false
+        },
+        {
+          "name": "Booming Blade",
+          "prepared": false,
+          "always": false,
+          "ritual": false
+        },
+        {
+          "name": "Dancing Lights",
+          "prepared": false,
+          "always": false,
+          "ritual": false
+        }
+      ],
+      "1": [
+        {
+          "name": "Shield",
+          "prepared": true,
+          "always": false,
+          "ritual": false
+        },
+        {
+          "name": "Hex",
+          "prepared": true,
+          "always": false,
+          "ritual": false
+        },
+        {
+          "name": "Bless",
+          "prepared": true,
+          "always": false,
+          "ritual": false
+        },
+        {
+          "name": "Command",
+          "prepared": true,
+          "always": false,
+          "ritual": false
+        },
+        {
+          "name": "Shield of Faith",
+          "prepared": true,
+          "always": false,
+          "ritual": false
+        },
+        {
+          "name": "Cure Wounds",
+          "prepared": true,
+          "always": false,
+          "ritual": false
+        },
+        {
+          "name": "Faerie Fire",
+          "prepared": true,
+          "always": false,
+          "ritual": false
+        }
+      ],
+      "2": [
+        {
+          "name": "Aid",
+          "prepared": true,
+          "always": false,
+          "ritual": false
+        },
+        {
+          "name": "Find Steed",
+          "prepared": true,
+          "always": false,
+          "ritual": false
+        },
+        {
+          "name": "Darkness",
+          "prepared": true,
+          "always": false,
+          "ritual": false
+        }
+      ]
+    }
+  },
+  "favored_enemy": "",
+  "favored_terrain": "",
+  "appearance": {
+    "Age": "",
+    "Height": "",
+    "Weight": "",
+    "Eyes": "",
+    "Skin": "",
+    "Hair": ""
+  },
+  "backstory": "",
+  "coins": {
+    "cp": 0,
+    "sp": 0,
+    "ep": 0,
+    "gp": 15,
+    "pp": 0
+  },
+  "equipment": [
+    "Plate armor",
+    "Shield with holy symbol",
+    "Longsword",
+    "Javelins (5)",
+    "Prayer book",
+    "Incense (5 sticks)",
+    "Vestments",
+    "Common clothes",
+    "Priest's pack"
+  ],
+  "worn": {
+    "Head": "",
+    "Amulet": "",
+    "Cloak": "",
+    "Armour": "Plate armor",
+    "Arms": "",
+    "Belt": "",
+    "Ring1": "",
+    "Ring2": "",
+    "Boots": ""
+  },
+  "magic_items": []
+}

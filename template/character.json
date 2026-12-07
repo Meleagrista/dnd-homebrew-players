@@ -1,0 +1,112 @@
+{
+  "_help": [
+    "Copy this folder to characters/<your-character>/ and fill it in. Never delete a field: leave unused ones empty (\"\" text, [] list, {} group, null number).",
+    "Text in [brackets] says what goes there: replace it. Each list (classes, attacks, features, trackers, spells, magic_items) shows ONE example entry with every key:",
+    "copy it for each entry you need, or delete it to leave the list empty []. Keys you do not use stay in the entry, empty. The README explains every field."
+  ],
+  "name": "{{NAME}}",
+  "player": "[your name, always written the same]",
+  "status": "alive",
+  "status_note": "",
+  "class": "[Fighter, Wizard...]",
+  "subclass": "[subclass, or empty before you get one]",
+  "level": 1,
+  "classes": [
+    {
+      "class": "[only for multiclass: one entry per class, the main one included]",
+      "level": 1,
+      "subclass": ""
+    }
+  ],
+  "race": "[race]",
+  "background": "[background]",
+  "alignment": "[Lawful Good...]",
+  "xp": "",
+  "scores": {
+    "STR": 10,
+    "DEX": 10,
+    "CON": 10,
+    "INT": 10,
+    "WIS": 10,
+    "CHA": 10
+  },
+  "skills": {
+    "proficient": [
+      "[Athletics]"
+    ],
+    "expertise": []
+  },
+  "saves": [],
+  "ac": 10,
+  "shield_bonus": "",
+  "init_bonus": 0,
+  "speed": "30 ft.",
+  "hp_max": null,
+  "senses": "",
+  "check_bonus": {},
+  "proficiencies": {
+    "Armor": "[Light armor, shields]",
+    "Weapons": "[Simple weapons]",
+    "Tools": "",
+    "Languages": "[Common, Elvish]"
+  },
+  "attacks": [
+    {
+      "name": "[Longsword]",
+      "ability": "[STR or DEX: the bonus and damage are worked out]",
+      "die": "[1d8]",
+      "type": "[slashing]",
+      "magic": 0,
+      "proficient": true,
+      "bonus": "",
+      "damage": "",
+      "notes": "[Versatile 1d10]"
+    }
+  ],
+  "features": [
+    {
+      "name": "[Fey Ancestry]",
+      "kind": "[race, racial feat, background, choice or subclass]",
+      "text": "[what it does, short]",
+      "subclass": false,
+      "level": null,
+      "when": "",
+      "replaces": "",
+      "tag": ""
+    }
+  ],
+  "trackers": [
+    {
+      "name": "[Lucky]",
+      "uses": 1,
+      "recharge": "[Long rest]"
+    }
+  ],
+  "casting_ability": "",
+  "cantrips_known": "",
+  "spells_known": "",
+  "spells": {
+    "prepared_note": "",
+    "list": {
+      "0": [
+        {
+          "name": "[Fire Bolt: spells by level, \"0\" for cantrips]",
+          "prepared": false,
+          "always": false,
+          "ritual": false
+        }
+      ]
+    }
+  },
+  "favored_enemy": "",
+  "favored_terrain": "",
+  "appearance": {
+    "Age": "",
+    "Height": "",
+    "Weight": "",
+    "Eyes": "",
+    "Skin": "",
+    "Hair": ""
+  },
+  "backstory": ""
+}
