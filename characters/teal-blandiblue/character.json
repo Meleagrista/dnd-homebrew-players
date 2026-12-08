@@ -1,0 +1,161 @@
+{
+  "name": "Teal Blandiblue",
+  "player": "Anabel",
+  "status": "alive",
+  "status_note": "",
+  "class": "Barbarian",
+  "subclass": "Path of the Giant",
+  "level": 3,
+  "classes": [],
+  "race": "",
+  "background": "Haunted One",
+  "alignment": "Chaotic Good",
+  "xp": "",
+  "scores": {
+    "STR": 18,
+    "DEX": 15,
+    "CON": 17,
+    "INT": 11,
+    "WIS": 11,
+    "CHA": 15
+  },
+  "skills": {
+    "proficient": [
+      "Survival",
+      "Investigation",
+      "Athletics",
+      "Nature"
+    ],
+    "expertise": []
+  },
+  "saves": [],
+  "ac": 15,
+  "shield_bonus": "",
+  "init_bonus": 0,
+  "speed": "30 ft.",
+  "hp_max": 43,
+  "senses": "",
+  "check_bonus": {},
+  "proficiencies": {
+    "Armor": "Light armor, medium armor, shields",
+    "Weapons": "Simple weapons, martial weapons",
+    "Tools": "",
+    "Languages": "Common, Primordial and Goblin"
+  },
+  "attacks": [
+    {
+      "name": "Morningstar",
+      "ability": "STR",
+      "die": "1d8",
+      "type": "piercing",
+      "magic": 0,
+      "proficient": true,
+      "bonus": "",
+      "damage": "",
+      "notes": ""
+    },
+    {
+      "name": "Handaxe",
+      "ability": "STR",
+      "die": "1d6",
+      "type": "slashing",
+      "magic": 0,
+      "proficient": true,
+      "bonus": "",
+      "damage": "",
+      "notes": "Light, Thrown 20/60 ft."
+    },
+    {
+      "name": "Javelin",
+      "ability": "STR",
+      "die": "1d6",
+      "type": "piercing",
+      "magic": 0,
+      "proficient": true,
+      "bonus": "",
+      "damage": "",
+      "notes": "Thrown 30/120 ft."
+    }
+  ],
+  "features": [
+        {
+        "name": "Adhesive",
+        "kind": "race",
+        "text": "You have advantage on Strength (Athletics) checks made to grapple a target. In addition, you can climb difficult surfaces, including upside down on ceilings, without needing to make an ability check.",
+        "subclass": false,
+        "level": null,
+        "when": "",
+        "replaces": "",
+        "tag": ""
+      },
+      {
+        "name": "Amorphous",
+        "kind": "race",
+        "text": "You can move through a space as narrow as 1 inch without squeezing. You leave behind any items you are carrying, and any equipment which you are proficient with merges into your form until you exit the space.",
+        "subclass": false,
+        "level": null,
+        "when": "",
+        "replaces": "",
+        "tag": ""
+      },
+      {
+        "name": "Darkvision",
+        "kind": "race",
+        "text": "You can see in dim light within 60 feet of you as if it were bright light, and in darkness as if it were dim light. You can't discern color in darkness, only shades of gray.",
+        "subclass": false,
+        "level": null,
+        "when": "",
+        "replaces": "",
+        "tag": ""
+      },
+      {
+        "name": "Dilution",
+        "kind": "race",
+        "text": "If you start your turn in a body of water, such as a lake, an ocean, you take 1d6 necrotic damage at the start of each of your turns. Rain is similarly harmful, but only inflicts 1 necrotic damage per turn.",
+        "subclass": false,
+        "level": null,
+        "when": "",
+        "replaces": "",
+        "tag": ""
+      },
+      {
+        "name": "Ooze Nature",
+        "kind": "race",
+        "text": "Your creature type is ooze. You don't require sleep and by moving across surfaces you can break down otherwise inedible substances to garner nutritional value.",
+        "subclass": false,
+        "level": null,
+        "when": "",
+        "replaces": "",
+        "tag": ""
+      },
+      {
+        "name": "Versatile Molds",
+        "kind": "race",
+        "text": "You can change simple miscellaneous details about yourself or make yourself a bit bigger or smaller at the end of a long rest.",
+        "subclass": false,
+        "level": null,
+        "when": "",
+        "replaces": "",
+        "tag": ""
+      }
+  ],
+  "trackers": [],
+  "casting_ability": "",
+  "cantrips_known": "",
+  "spells_known": "",
+  "spells": {
+    "prepared_note": "",
+    "list": {}
+  },
+  "favored_enemy": "",
+  "favored_terrain": "",
+  "appearance": {
+    "Age": "",
+    "Height": "",
+    "Weight": "",
+    "Eyes": "",
+    "Skin": "",
+    "Hair": ""
+  },
+  "backstory": ""
+}
