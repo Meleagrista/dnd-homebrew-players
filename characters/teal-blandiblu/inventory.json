@@ -1,7 +1,7 @@
 {
   "coins": {
     "cp": 0,
-    "sp": 0,
+    "sp": 1,
     "ep": 0,
     "gp": 0,
     "pp": 0
@@ -13,8 +13,7 @@
     "Javelin (4)",
     "Monster hunter’s pack",
     "Trinket",
-    "Common clothes",
-    "1 sp"
+    "Common clothes"
   ],
   "worn": {
     "Head": "",
