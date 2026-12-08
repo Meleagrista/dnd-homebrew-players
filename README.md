@@ -50,14 +50,14 @@ A check runs on every push and lists anything that doesn't follow the format bel
 | Field | Example | Notes |
 |---|---|---|
 | `scores` | `{"STR": 8, "DEX": 14, "CON": 14, "INT": 16, "WIS": 12, "CHA": 10}` | final scores, race bonuses included |
-| `skills` | `{"proficient": ["Arcana"], "expertise": []}` | |
+| `skills` | `{"proficient": ["Arcana"], "expertise": []}` | `expertise`: skills with double proficiency (bards from 3rd level, rogues from 1st); list them in `proficient` too |
 | `saves` | `[]` | `[]` = your class's usual saves; or e.g. `["WIS", "CHA"]` |
 | `ac` | `15` | without the shield; `null` = worked out |
 | `shield_bonus` | `""` | `"+2"` with a shield |
 | `init_bonus` | `0` | extra initiative (Alert: `5`) |
 | `speed` | `"30 ft."` | |
 | `hp_max` | `32` | `null` = worked out |
-| `senses` | `"Darkvision 60 ft."` | |
+| `senses` | `"Darkvision 60 ft."` | printed as a trait in the racial traits box |
 | `check_bonus` | `{}` | extra on every check of one ability, e.g. `{"CHA": 3}` |
 | `proficiencies` | `{"Armor": "", "Weapons": "Daggers, darts", "Tools": "", "Languages": "Common, Elvish"}` | |
 
@@ -95,6 +95,26 @@ A check runs on every push and lists anything that doesn't follow the format bel
 | `equipment` | `["Spellbook", "Dagger", "Rope (50 ft.)"]` | one item per line |
 | `worn` | `{"Head": "", "Amulet": "", "Cloak": "", "Armour": "Leather armor", "Arms": "", "Belt": "", "Ring1": "", "Ring2": "", "Boots": ""}` | all nine slots, always; `""` when empty |
 | `magic_items` | `[]` | a list of **magic item entries** |
+
+## Inventory: how items are sorted
+
+Write each item as you would say it: `"Longsword"`, `"Javelins (5)"`, `"Rope (50 ft.)"`. A number in brackets is how many you carry; any other text in brackets is a detail. Nothing else is stored: the Inventory tab picks the group and the icon from words in the name.
+
+| Group | Words that put an item there |
+|---|---|
+| Weapons | sword (longsword, shortsword…), dagger, axe, mace, bow, crossbow, spear, lance, whip, club, flail, rapier, scimitar, warhammer, knife, glaive, halberd, pike, trident, maul, morningstar, sickle, sling; ammunition: javelin, arrow, bolt, dart, stake, bullet, quiver |
+| Armor and shield | armor (or armour), shield, helm, mail, gauntlet |
+| Magic items | a name from the Magic items catalog, or an item marked as magic (below) |
+| Gear | everything else; the icon still follows the name: book, scroll, map, potion, flask, vial, torch, lantern, candle, rope, chain, rations, waterskin, kit, tools, pouch, bag, pack, cloak, boots, gloves, robes, clothes, costume, ring, wand, rod, staff, amulet, holy symbol, lute, flute, drum, key… |
+
+The first word that matches wins, so `"Arrow case"` is ammunition and `"Spellbook"` a book. If an item lands in the wrong group, name it more plainly (`"Quiver of arrows"`, `"Longsword"`).
+
+## Magic items
+
+- **From the catalog**: write the item's name exactly as the Magic items catalog has it (capitals don't matter): `"Bag of Holding"`, `"Potion of Healing (2)"`. It shows in Magic items with its rarity colour and links to its catalog page. Homebrew items count too, by the name on their page.
+- **Not in any catalog** (a one-off the DM gave you): add `(magic)` after the name: `"Grandmother's Locket (magic)"`. The word is only a marker: it is never shown on the Inventory tab or the sheet.
+- **Effects and attunement**: also give the item a **magic item entry** in `magic_items` (below) with the same `name`, a short `text` and `attuned`. That entry fills the sheet's magic item lines, and an equipment line with the same name counts as magic even without `(magic)`.
+- The Workshop and the sheet turn the **weapons** in `equipment` into attacks when `attacks` is empty, so a plain `"Dagger"` is enough; write an attack entry yourself for a magic weapon (`magic: 1`).
 
 ## Entries in lists
 
