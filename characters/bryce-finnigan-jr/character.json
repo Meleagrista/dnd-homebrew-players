@@ -1,0 +1,166 @@
+{
+  "name": "Bryce Finnigan Jr",
+  "player": "Martín",
+  "status": "alive",
+  "status_note": "",
+  "class": "Sorcerer",
+  "subclass": "Wild Magic",
+  "level": 3,
+  "classes": [],
+  "race": "Tiefling (Bloodline of Mephistopheles)",
+  "background": "Wizard Apprentice",
+  "alignment": "Neutral Evil",
+  "xp": "",
+  "scores": {
+    "STR": 8,
+    "DEX": 12,
+    "CON": 14,
+    "INT": 16,
+    "WIS": 14,
+    "CHA": 16
+  },
+  "skills": {
+    "proficient": [
+      "Arcana",
+      "Nature",
+      "Deception",
+      "Insight"
+    ],
+    "expertise": []
+  },
+  "saves": [],
+  "ac": 13,
+  "shield_bonus": "",
+  "init_bonus": 0,
+  "speed": "30 ft.",
+  "hp_max": 18,
+  "senses": "Darkvision 60 ft.",
+  "check_bonus": {},
+  "proficiencies": {
+    "Armor": "",
+    "Weapons": "Daggers, darts, slings, quarterstaffs, light crossbows",
+    "Tools": "One type of artisan's tools",
+    "Languages": "Common, Infernal, Elven"
+  },
+  "attacks": [
+    {
+      "name": "Dagger",
+      "ability": "DEX",
+      "die": "1d4",
+      "type": "piercing",
+      "magic": 0,
+      "proficient": true,
+      "bonus": "",
+      "damage": "",
+      "notes": "Finesse, Light, Thrown 20/60 ft."
+    }
+  ],
+  "features": [
+    {
+      "name": "Hellish Resistance",
+      "kind": "race",
+      "text": "You have resistance to fire damage.",
+      "subclass": false,
+      "level": null,
+      "when": "",
+      "replaces": "",
+      "tag": ""
+    },
+    {
+      "name": "Legacy of Cania",
+      "kind": "race",
+      "text": "You know mage hand. From 3rd level you can cast burning hands as a 2nd-level spell, and from 5th level flame blade (as a 3rd-level spell), each once per long rest.",
+      "subclass": false,
+      "level": null,
+      "when": "",
+      "replaces": "",
+      "tag": ""
+    }
+  ],
+  "trackers": [],
+  "casting_ability": "CHA",
+  "cantrips_known": "4",
+  "spells_known": "4",
+  "spells": {
+    "prepared_note": "",
+    "list": {
+      "0": [
+        {
+          "name": "Fire Bolt",
+          "prepared": false,
+          "always": false,
+          "ritual": false
+        },
+        {
+          "name": "Blade Ward",
+          "prepared": false,
+          "always": false,
+          "ritual": false
+        },
+        {
+          "name": "Minor Illusion",
+          "prepared": false,
+          "always": false,
+          "ritual": false
+        },
+        {
+          "name": "Prestidigitation",
+          "prepared": false,
+          "always": false,
+          "ritual": false
+        },
+        {
+          "name": "Mage Hand",
+          "prepared": false,
+          "always": true,
+          "ritual": false
+        }
+      ],
+      "1": [
+        {
+          "name": "Shield",
+          "prepared": true,
+          "always": false,
+          "ritual": false
+        },
+        {
+          "name": "Magic Missile",
+          "prepared": true,
+          "always": false,
+          "ritual": false
+        },
+        {
+          "name": "Burning Hands",
+          "prepared": false,
+          "always": true,
+          "ritual": false
+        }
+      ],
+      "2": [
+        {
+          "name": "Misty Step",
+          "prepared": true,
+          "always": false,
+          "ritual": false
+        },
+        {
+          "name": "Scorching Ray",
+          "prepared": true,
+          "always": false,
+          "ritual": false
+        }
+      ]
+    }
+  },
+  "favored_enemy": "",
+  "favored_terrain": "",
+  "appearance": {
+    "Age": "",
+    "Height": "",
+    "Weight": "",
+    "Eyes": "",
+    "Skin": "",
+    "Hair": ""
+  },
+  "backstory": ""
+}

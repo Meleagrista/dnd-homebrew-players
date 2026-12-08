@@ -1,0 +1,34 @@
+{
+  "coins": {
+    "cp": 0,
+    "sp": 0,
+    "ep": 0,
+    "gp": 15,
+    "pp": 0
+  },
+  "equipment": [
+    "Staff",
+    "Leather armor",
+    "Component pouch",
+    "Explorer's pack",
+    "Dagger (2)",
+    "Bottle of black ink",
+    "Ink pen",
+    "Abacus",
+    "Book of arcane theory",
+    "School uniform",
+    "Pouch"
+  ],
+  "worn": {
+    "Head": "",
+    "Amulet": "",
+    "Cloak": "",
+    "Armour": "Leather armor",
+    "Arms": "",
+    "Belt": "",
+    "Ring1": "",
+    "Ring2": "",
+    "Boots": ""
+  },
+  "magic_items": []
+}
