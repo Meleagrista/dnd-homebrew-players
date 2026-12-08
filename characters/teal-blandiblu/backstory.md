@@ -2,7 +2,7 @@
 lang: es
 ---
 
-# Teal Blandiblue
+# Teal Blandiblu
 
 Niña slime. Cuando está en reposo, es solo una masa. Cuando está activa, tiene forma humanoide. Para mantenerse siempre con su segunda forma, intenta siempre estar ocupada, asi que está siempre toqueteando partes de su cuerpo como si tuviera tdah y estuviera jugando con un slime de TikTok. 
 
