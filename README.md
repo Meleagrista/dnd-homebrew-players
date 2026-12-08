@@ -104,10 +104,11 @@ Write each item as you would say it: `"Longsword"`, `"Javelins (5)"`, `"Rope (50
 |---|---|
 | Weapons | sword (longsword, shortsword…), dagger, axe, mace, bow, crossbow, spear, lance, whip, club, flail, rapier, scimitar, warhammer, knife, glaive, halberd, pike, trident, maul, morningstar, sickle, sling; ammunition: javelin, arrow, bolt, dart, stake, bullet, quiver |
 | Armor and shield | armor (or armour), shield, helm, mail, gauntlet |
+| Instruments | lute, lyre, flute, drum, horn, viol, pipes, bagpipes, harp, fiddle, organ, dulcimer, shawm, mandolin, instrument |
 | Magic items | a name from the Magic items catalog, or an item marked as magic (below) |
-| Gear | everything else; the icon still follows the name: book, scroll, map, potion, flask, vial, torch, lantern, candle, rope, chain, rations, waterskin, kit, tools, pouch, bag, pack, cloak, boots, gloves, robes, clothes, costume, ring, wand, rod, staff, amulet, holy symbol, lute, flute, drum, key… |
+| Gear | everything else; the icon still follows the name: book, scroll, map, potion, flask, vial, torch, lantern, candle, rope, chain, rations, waterskin, kit, tools, pouch, bag, pack, cloak, boots, gloves, robes, clothes, costume, ring, wand, rod, staff, amulet, holy symbol, key… |
 
-The first word that matches wins, so `"Arrow case"` is ammunition and `"Spellbook"` a book. If an item lands in the wrong group, name it more plainly (`"Quiver of arrows"`, `"Longsword"`).
+The first word that matches wins, so `"Arrow case"` is ammunition and `"Spellbook"` a book. If an item lands in the wrong group, name it more plainly (`"Quiver of arrows"`, `"Longsword"`), or add a marker word in brackets at the end: `(weapon)`, `(armor)` (or `(armour)`, `(shield)`), `(instrument)` or `(magic)` (below). `"Hurdy-gurdy (instrument)"`, `"Bone club (weapon)"`, `"Javelins (5) (weapon)"`. Markers are never shown on the Inventory tab or the sheet.
 
 ## Magic items
 
@@ -115,6 +116,18 @@ The first word that matches wins, so `"Arrow case"` is ammunition and `"Spellboo
 - **Not in any catalog** (a one-off the DM gave you): add `(magic)` after the name: `"Grandmother's Locket (magic)"`. The word is only a marker: it is never shown on the Inventory tab or the sheet.
 - **Effects and attunement**: also give the item a **magic item entry** in `magic_items` (below) with the same `name`, a short `text` and `attuned`. That entry fills the sheet's magic item lines, and an equipment line with the same name counts as magic even without `(magic)`.
 - The Workshop and the sheet turn the **weapons** in `equipment` into attacks when `attacks` is empty, so a plain `"Dagger"` is enough; write an attack entry yourself for a magic weapon (`magic: 1`).
+
+## Backstory in Spanish (or another language)
+
+`backstory.md` can be in any language. Mark Spanish with `backstory.es.md` as the file name, or with these lines at the very top:
+
+```markdown
+---
+lang: es
+---
+```
+
+The page then shows an **ES** tag. If someone later writes an English version, save it next to it as `backstory.en.md` (or the Spanish one as `backstory.es.md` next to an English `backstory.md`): the Backstory tab gets an **English | Español** switch, English first.
 
 ## Entries in lists
 
