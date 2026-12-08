@@ -1,5 +1,5 @@
 {
-  "name": "Teal Blandiblue",
+  "name": "Teal Blandiblu",
   "player": "Anabel",
   "status": "alive",
   "status_note": "",
@@ -145,7 +145,22 @@
   "spells_known": "",
   "spells": {
     "prepared_note": "",
-    "list": {}
+    "list": {
+      "0": [
+        {
+          "name": "Druidcraft",
+          "prepared": false,
+          "always": false,
+          "ritual": false
+        },
+        {
+          "name": "Thaumaturgy",
+          "prepared": false,
+          "always": false,
+          "ritual": false
+        }
+      ]
+    }
   },
   "favored_enemy": "",
   "favored_terrain": "",
