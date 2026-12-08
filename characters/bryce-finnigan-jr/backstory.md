@@ -1,5 +1,4 @@
 ---
-name: Bryce Finnigan Jr.
 lang: es
 ---
 
