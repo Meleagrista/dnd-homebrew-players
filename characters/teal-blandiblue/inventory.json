@@ -1,0 +1,31 @@
+{
+  "coins": {
+    "cp": 0,
+    "sp": 0,
+    "ep": 0,
+    "gp": 0,
+    "pp": 0
+  },
+  "equipment": [
+    "Morningstar",
+    "Handaxe (2)",
+    "Explorer's pack",
+    "Javelin (4)",
+    "Monster hunter’s pack",
+    "Trinket",
+    "Common clothes",
+    "1 sp"
+  ],
+  "worn": {
+    "Head": "",
+    "Amulet": "",
+    "Cloak": "",
+    "Armour": "",
+    "Arms": "",
+    "Belt": "",
+    "Ring1": "",
+    "Ring2": "",
+    "Boots": ""
+  },
+  "magic_items": []
+}
