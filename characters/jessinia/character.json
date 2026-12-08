@@ -50,7 +50,7 @@
       "die": "1d4",
       "type": "slashing",
       "magic": 0,
-      "proficient": false,
+      "proficient": true,
       "bonus": "",
       "damage": "",
       "notes": "Finesse, Reach"
