@@ -1,0 +1,32 @@
+{
+  "coins": {
+    "cp": 0,
+    "sp": 0,
+    "ep": 0,
+    "gp": 15,
+    "pp": 0
+  },
+  "equipment": [
+    "Whip",
+    "Entertainer's pack",
+    "Flute",
+    "Leather armor",
+    "Dagger",
+    "Organo",
+    "The favor of an admirer",
+    "Costume",
+    "Pouch"
+  ],
+  "worn": {
+    "Head": "",
+    "Amulet": "",
+    "Cloak": "",
+    "Armour": "",
+    "Arms": "",
+    "Belt": "",
+    "Ring1": "",
+    "Ring2": "",
+    "Boots": ""
+  },
+  "magic_items": []
+}
