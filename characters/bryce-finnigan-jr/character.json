@@ -53,6 +53,17 @@
       "bonus": "",
       "damage": "",
       "notes": "Finesse, Light, Thrown 20/60 ft."
+    },
+    {
+      "name": "Quarterstaff",
+      "ability": "STR",
+      "die": "1d6",
+      "type": "bludgeoning",
+      "magic": 0,
+      "proficient": true,
+      "bonus": "",
+      "damage": "",
+      "notes": "Versatile (1d8)"
     }
   ],
   "features": [
@@ -70,6 +81,26 @@
       "name": "Legacy of Cania",
       "kind": "race",
       "text": "You know mage hand. From 3rd level you can cast burning hands as a 2nd-level spell, and from 5th level flame blade (as a 3rd-level spell), each once per long rest.",
+      "subclass": false,
+      "level": null,
+      "when": "",
+      "replaces": "",
+      "tag": ""
+    },
+    {
+      "name": "Metamagic: Quickened Spell",
+      "kind": "choice",
+      "text": "2 points: a 1-action spell becomes a bonus action.",
+      "subclass": false,
+      "level": null,
+      "when": "",
+      "replaces": "",
+      "tag": ""
+    },
+    {
+      "name": "Metamagic: Transmuted Spell",
+      "kind": "choice",
+      "text": "1 point: change acid, cold, fire, lightning, poison or thunder damage to another of those types.",
       "subclass": false,
       "level": null,
       "when": "",
