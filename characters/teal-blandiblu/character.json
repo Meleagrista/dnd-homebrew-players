@@ -32,7 +32,7 @@
   "ac": 15,
   "shield_bonus": "",
   "init_bonus": 0,
-  "speed": "30 ft.",
+  "speed": "25 ft.",
   "hp_max": 43,
   "senses": "",
   "check_bonus": {},
@@ -111,7 +111,7 @@
       {
         "name": "Dilution",
         "kind": "race",
-        "text": "If you start your turn in a body of water, such as a lake, an ocean, you take 1d6 necrotic damage at the start of each of your turns. Rain is similarly harmful, but only inflicts 1 necrotic damage per turn.",
+        "text": "If you start your turn in a body of water you take 1d6 necrotic damage at the start of each of your turns. Rain is similarly harmful, but only inflicts 1 necrotic damage per turn.",
         "subclass": false,
         "level": null,
         "when": "",
