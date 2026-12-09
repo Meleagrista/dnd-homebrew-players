@@ -117,26 +117,6 @@
         "when": "",
         "replaces": "",
         "tag": ""
-      },
-      {
-        "name": "Ooze Nature",
-        "kind": "race",
-        "text": "Your creature type is ooze. You don't require sleep and by moving across surfaces you can break down otherwise inedible substances to garner nutritional value.",
-        "subclass": false,
-        "level": null,
-        "when": "",
-        "replaces": "",
-        "tag": ""
-      },
-      {
-        "name": "Versatile Molds",
-        "kind": "race",
-        "text": "You can change simple miscellaneous details about yourself or make yourself a bit bigger or smaller at the end of a long rest.",
-        "subclass": false,
-        "level": null,
-        "when": "",
-        "replaces": "",
-        "tag": ""
       }
   ],
   "trackers": [],
