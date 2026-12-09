@@ -81,7 +81,7 @@
         {
         "name": "Adhesive",
         "kind": "race",
-        "text": "You have advantage on Strength (Athletics) checks made to grapple a target. In addition, you can climb difficult surfaces, including upside down on ceilings, without needing to make an ability check.",
+        "text": "You have advantage on Strength (Athletics) checks made to grapple. In addition, you can climb difficult surfaces, including upside down.",
         "subclass": false,
         "level": null,
         "when": "",
@@ -91,7 +91,7 @@
       {
         "name": "Amorphous",
         "kind": "race",
-        "text": "You can move through a space as narrow as 1 inch without squeezing. You leave behind any items you are carrying, and any equipment which you are proficient with merges into your form until you exit the space.",
+        "text": "You can move through a space as narrow as 1 inch without squeezing. You leave behind any items you are carrying, and any equipment which you are proficient with merges into your form.",
         "subclass": false,
         "level": null,
         "when": "",
@@ -114,6 +114,16 @@
         "text": "If you start your turn in a body of water you take 1d6 necrotic damage at the start of each of your turns. Rain is similarly harmful, but only inflicts 1 necrotic damage per turn.",
         "subclass": false,
         "level": null,
+        "when": "",
+        "replaces": "",
+        "tag": ""
+      },
+      {
+        "name": "Corrosive Form",
+        "kind": "class",
+        "text": "Your unarmed strikes deal acid damage equal to 1d4 + your CON modifier. In addition, you are resistant to acid damage.",
+        "subclass": true,
+        "level": 3,
         "when": "",
         "replaces": "",
         "tag": ""
