@@ -123,7 +123,7 @@
         "kind": "class",
         "text": "Your unarmed strikes deal acid damage equal to 1d4 + your CON modifier. In addition, you are resistant to acid damage.",
         "subclass": true,
-        "level": 3,
+        "level": null,
         "when": "",
         "replaces": "",
         "tag": ""
