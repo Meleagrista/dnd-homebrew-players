@@ -1,7 +1,7 @@
 {
   "_help": [
     "Copy this folder to characters/<your-character>/ and fill it in. Never delete a field: leave unused ones empty (\"\" text, [] list, {} group, null number).",
-    "Text in [brackets] says what goes there: replace it. Each list (classes, attacks, features, trackers, spells, magic_items) shows ONE example entry with every key:",
+    "Text in [brackets] says what goes there: replace it. Each list (classes, attacks, features, trackers, wild_shapes, spells, magic_items) shows ONE example entry with every key:",
     "copy it for each entry you need, or delete it to leave the list empty []. Keys you do not use stay in the entry, empty. The README explains every field."
   ],
   "name": "{{NAME}}",
@@ -80,6 +80,12 @@
       "name": "[Lucky]",
       "uses": 1,
       "recharge": "[Long rest]"
+    }
+  ],
+  "wild_shapes": [
+    {
+      "name": "[Wolf]",
+      "notes": "[druids only: a beast you have seen; leave the list empty [] otherwise]"
     }
   ],
   "casting_ability": "",
