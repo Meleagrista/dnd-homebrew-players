@@ -1,0 +1,191 @@
+{
+  "name": "Calvin Cordozar",
+  "player": "Nacho",
+  "status": "alive",
+  "status_note": "",
+  "class": "Druid",
+  "subclass": "Circle of the Moon",
+  "level": 3,
+  "classes": [],
+  "race": "Wood Elf",
+  "background": "Planar Philosopher",
+  "alignment": "Neutral Good",
+  "xp": "",
+  "scores": {
+    "STR": 5,
+    "DEX": 16,
+    "CON": 15,
+    "INT": 9,
+    "WIS": 18,
+    "CHA": 13
+  },
+  "skills": {
+    "proficient": [
+      "Arcana",
+      "Nature",
+      "Medicine",
+      "Animal Handling",
+      "Perception"
+    ],
+    "expertise": []
+  },
+  "saves": [],
+  "ac": 14,
+  "shield_bonus": 2,
+  "init_bonus": 0,
+  "speed": "35 ft.",
+  "hp_max": 27,
+  "senses": "Darkvision 60 ft.",
+  "check_bonus": {},
+  "proficiencies": {
+    "Armor": "Light armor, medium armor, shields",
+    "Weapons": "Clubs, daggers, javelins, maces, quarterstaffs, sickles, spears, darts, slings, scimitars",
+    "Tools": "Herbalism kit",
+    "Languages": "Common, Elvish, Sylvan, Primordial"
+  },
+  "attacks": [
+    {
+      "name": "Quarterstaff",
+      "ability": "STR",
+      "die": "1d6",
+      "type": "bludgeoning",
+      "magic": 0,
+      "proficient": true,
+      "bonus": "",
+      "damage": "",
+      "notes": "Versatile 1d8"
+    }
+  ],
+  "features": [
+    {
+      "name": "Fey Ancestry",
+      "kind": "race",
+      "text": "You have advantage on saving throws against being charmed, and magic cannot put you to sleep.",
+      "subclass": false,
+      "level": null,
+      "when": "",
+      "replaces": "",
+      "tag": ""
+    },
+    {
+      "name": "Keen Senses",
+      "kind": "race",
+      "text": "You have proficiency in the Perception skill.",
+      "subclass": false,
+      "level": null,
+      "when": "",
+      "replaces": "",
+      "tag": ""
+    },
+    {
+      "name": "Elf Weapon Training",
+      "kind": "race",
+      "text": "Proficiency with the longsword, shortsword, shortbow and longbow.",
+      "subclass": false,
+      "level": null,
+      "when": "",
+      "replaces": "",
+      "tag": ""
+    },
+    {
+      "name": "Fleet of Foot",
+      "kind": "race",
+      "text": "Your walking speed is 35 ft..",
+      "subclass": false,
+      "level": null,
+      "when": "",
+      "replaces": "",
+      "tag": ""
+    },
+    {
+      "name": "Mask of the Wild",
+      "kind": "race",
+      "text": "You can try to hide when you are only lightly obscured by natural phenomena such as foliage, heavy rain, falling snow or mist.",
+      "subclass": false,
+      "level": null,
+      "when": "",
+      "replaces": "",
+      "tag": ""
+    }
+  ],
+  "trackers": [],
+  "casting_ability": "",
+  "cantrips_known": 2,
+  "spells_known": "",
+  "spells": {
+    "prepared_note": "Prepared spells: WIS + your level; change them after a long rest.",
+    "list": {
+      "0": [
+        {
+          "name": "Guidance",
+          "prepared": true,
+          "always": false,
+          "ritual": false
+        },
+        {
+          "name": "Produce Flame",
+          "prepared": true,
+          "always": false,
+          "ritual": false
+        }
+      ],
+      "1": [
+        {
+          "name": "Absorb Elements",
+          "prepared": true,
+          "always": false,
+          "ritual": false
+        },
+        {
+          "name": "Entangle",
+          "prepared": true,
+          "always": false,
+          "ritual": false
+        },
+        {
+          "name": "Healing Word",
+          "prepared": true,
+          "always": false,
+          "ritual": false
+        },
+        {
+          "name": "Speak with Animals",
+          "prepared": true,
+          "always": false,
+          "ritual": true
+        }
+      ],
+      "2": [
+        {
+          "name": "Enhance Ability",
+          "prepared": true,
+          "always": false,
+          "ritual": false
+        },
+        {
+          "name": "Healing Spirit",
+          "prepared": true,
+          "always": false,
+          "ritual": false
+        },
+        {
+          "name": "Spike Growth",
+          "prepared": true,
+          "always": false,
+          "ritual": false
+        }
+      ]
+    }
+  },
+  "favored_enemy": "",
+  "favored_terrain": "",
+  "appearance": {
+    "Age": "",
+    "Height": "",
+    "Weight": "",
+    "Eyes": "",
+    "Skin": "",
+    "Hair": ""
+  },
+  "backstory": ""
+}

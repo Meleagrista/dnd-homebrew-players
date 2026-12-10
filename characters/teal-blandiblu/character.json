@@ -81,7 +81,7 @@
         {
         "name": "Adhesive",
         "kind": "race",
-        "text": "You have advantage on Strength (Athletics) checks made to grapple. In addition, you can climb difficult surfaces, including upside down.",
+        "text": "You have advantage on checks made to grapple. You can climb any surface, including upside down.",
         "subclass": false,
         "level": null,
         "when": "",
@@ -91,7 +91,7 @@
       {
         "name": "Amorphous",
         "kind": "race",
-        "text": "You can move through a space as narrow as 1 inch without squeezing. You leave behind any items but not any equipment which you are proficient.",
+        "text": "You can move through a space as narrow as 1 inch without squeezing. You leave behind any items you are not proficient with.",
         "subclass": false,
         "level": null,
         "when": "",
@@ -101,7 +101,7 @@
       {
         "name": "Darkvision",
         "kind": "race",
-        "text": "You can see in dim light within 60 feet of you as if it were bright light, and in darkness as if it were dim light.",
+        "text": "You can see in dim light within 60 feet of you as if it were bright light...",
         "subclass": false,
         "level": null,
         "when": "",
@@ -111,7 +111,7 @@
       {
         "name": "Dilution",
         "kind": "race",
-        "text": "If you start your turn in a body of water you take 1d6 necrotic damage at the start of each of your turns. Rain inflicts 1 necrotic damage per turn.",
+        "text": "If you start your turn in a body of water you take 1d6 necrotic damage. Rain inflicts 1 necrotic damage per turn.",
         "subclass": false,
         "level": null,
         "when": "",
@@ -121,7 +121,7 @@
       {
         "name": "Corrosive Form",
         "kind": "race",
-        "text": "Your unarmed strikes deal acid damage equal to 1d4 + your CON modifier. In addition, you are resistant to acid damage.",
+        "text": "Unarmed strikes deal acid damage equal to 1d4 + your CON modifier. You are resistant to acid damage.",
         "subclass": true,
         "level": null,
         "when": "",
