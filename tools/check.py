@@ -79,7 +79,9 @@ def entry_problems(c, entry_types):
                 out.append(f'{where} "{e.get("name") or ""}" has an unknown key "{k}"')
             elif json_type(v) not in types[k]:
                 out.append(f'{where} "{e.get("name") or ""}": "{k}" must be {" or ".join(types[k])}')
-    for field in ('classes', 'attacks', 'features', 'trackers', 'magic_items'):
+    for field in ('classes', 'attacks', 'features', 'trackers', 'wild_shapes', 'magic_items'):
+        if field not in entry_types:
+            continue
         for e in c.get(field) or [] if isinstance(c.get(field), list) else []:
             one(field, e, entry_types[field])
     sp = c.get('spells')

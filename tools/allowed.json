@@ -456,6 +456,9 @@
   "trackers": [
    "list"
   ],
+  "wild_shapes": [
+   "list"
+  ],
   "casting_ability": [
    "string"
   ],
@@ -577,6 +580,14 @@
     "number"
    ],
    "recharge": [
+    "string"
+   ]
+  },
+  "wild_shapes": {
+   "name": [
+    "string"
+   ],
+   "notes": [
     "string"
    ]
   },

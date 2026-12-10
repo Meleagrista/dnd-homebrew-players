@@ -68,6 +68,7 @@ A check runs on every push and lists anything that doesn't follow the format bel
 | `attacks` | a list of **attack entries** |
 | `features` | a list of **feature entries**: only what the class doesn't give you (race, background, choices, subclass features not built in) |
 | `trackers` | a list of **tracker entries**: extra limited uses |
+| `wild_shapes` | druids: a list of **wild shape entries**, the beasts you can turn into; `[]` for everyone else |
 
 **Spells**
 
@@ -175,6 +176,15 @@ Every key an entry can have, in order. Keys you don't use can be left out.
 | `name` | `"Lucky"` | |
 | `uses` | `3` | |
 | `recharge` | `"Long rest"` | |
+
+**Wild shape entry** (`wild_shapes`, druids)
+
+| Key | Example | Empty |
+|---|---|---|
+| `name` | `"Wolf"`: the beast's name as in the Monsters catalog (SRD); `"Air Elemental"` for a Circle of the Moon druid of 10th level | |
+| `notes` | `"seen in the Greenwood"` | `""` |
+
+Each form's CR, AC, hit points, speeds and attacks are looked up for you and printed in the sheet's *Beasts Shapes Known* box. A form your level doesn't allow yet is printed with "(from level 8)" and greyed out on the Session tab. The Workshop's **Wild Shape forms** section picks them for you.
 
 **Spell entry** (in `spells` → `list`)
 
