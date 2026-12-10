@@ -1,0 +1,30 @@
+{
+  "coins": {
+    "cp": 0,
+    "sp": 0,
+    "ep": 0,
+    "gp": 0,
+    "pp": 0
+  },
+  "equipment": [
+    "[one item per line]"
+  ],
+  "worn": {
+    "Head": "",
+    "Amulet": "",
+    "Cloak": "",
+    "Armour": "",
+    "Arms": "",
+    "Belt": "",
+    "Ring1": "",
+    "Ring2": "",
+    "Boots": ""
+  },
+  "magic_items": [
+    {
+      "name": "[Cloak of Protection]",
+      "text": "[+1 AC and saving throws]",
+      "attuned": false
+    }
+  ]
+}
