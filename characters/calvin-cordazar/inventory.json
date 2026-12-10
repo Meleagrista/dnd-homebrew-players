@@ -3,11 +3,19 @@
     "cp": 0,
     "sp": 0,
     "ep": 0,
-    "gp": 0,
+    "gp": 10,
     "pp": 0
   },
   "equipment": [
-    "[one item per line]"
+    "Wooden shield",
+    "Quarterstaff",
+    "Leather armor",
+    "Explorer's pack",
+    "Druidic focus",
+    "Bong",
+    "Political manifesto",
+    "Faction clothes",
+    "Pouch"
   ],
   "worn": {
     "Head": "",
@@ -20,11 +28,5 @@
     "Ring2": "",
     "Boots": ""
   },
-  "magic_items": [
-    {
-      "name": "[Cloak of Protection]",
-      "text": "[+1 AC and saving throws]",
-      "attuned": false
-    }
-  ]
+  "magic_items": []
 }

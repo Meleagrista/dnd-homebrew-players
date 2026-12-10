@@ -122,7 +122,7 @@
         "name": "Corrosive Form",
         "kind": "race",
         "text": "Unarmed strikes deal acid damage equal to 1d4 + your CON modifier. You are resistant to acid damage.",
-        "subclass": true,
+        "subclass": false,
         "level": null,
         "when": "",
         "replaces": "",
