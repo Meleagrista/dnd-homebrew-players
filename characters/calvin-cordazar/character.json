@@ -109,6 +109,36 @@
     }
   ],
   "trackers": [],
+  "wild_shapes": [
+    {
+      "name": "Dire Wolf",
+      "notes": ""
+    },
+    {
+      "name": "Riding Horse",
+      "notes": ""
+    },
+    {
+      "name": "Brown Bear",
+      "notes": ""
+    },
+    {
+      "name": "Giant Spider",
+      "notes": ""
+    },
+    {
+      "name": "Panther",
+      "notes": ""
+    },
+    {
+      "name": "Giant Weasel",
+      "notes": ""
+    },
+    {
+      "name": "Cat",
+      "notes": ""
+    }
+  ],
   "casting_ability": "",
   "cantrips_known": 2,
   "spells_known": "",
