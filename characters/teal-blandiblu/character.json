@@ -34,7 +34,7 @@
   "init_bonus": 0,
   "speed": "25 ft.",
   "hp_max": 43,
-  "senses": "",
+  "senses": "Blindsight 10 ft.",
   "check_bonus": {},
   "proficiencies": {
     "Armor": "Light armor, medium armor, shields",
@@ -78,56 +78,36 @@
     }
   ],
   "features": [
-        {
-        "name": "Adhesive",
-        "kind": "race",
-        "text": "You have advantage on checks made to grapple. You can climb any surface, including upside down.",
-        "subclass": false,
-        "level": null,
-        "when": "",
-        "replaces": "",
-        "tag": ""
-      },
-      {
-        "name": "Amorphous",
-        "kind": "race",
-        "text": "You can move through a space as narrow as 1 inch without squeezing. You leave behind any items you are not proficient with.",
-        "subclass": false,
-        "level": null,
-        "when": "",
-        "replaces": "",
-        "tag": ""
-      },
-      {
-        "name": "Darkvision",
-        "kind": "race",
-        "text": "You can see in dim light within 60 feet of you as if it were bright light...",
-        "subclass": false,
-        "level": null,
-        "when": "",
-        "replaces": "",
-        "tag": ""
-      },
-      {
-        "name": "Dilution",
-        "kind": "race",
-        "text": "If you start your turn in a body of water you take 1d6 necrotic damage. Rain inflicts 1 necrotic damage per turn.",
-        "subclass": false,
-        "level": null,
-        "when": "",
-        "replaces": "",
-        "tag": ""
-      },
-      {
-        "name": "Corrosive Form",
-        "kind": "race",
-        "text": "Unarmed strikes deal acid damage equal to 1d4 + your CON modifier. You are resistant to acid damage.",
-        "subclass": false,
-        "level": null,
-        "when": "",
-        "replaces": "",
-        "tag": ""
-      }
+    {
+      "name": "Corrosive Body",
+      "kind": "race",
+      "text": "Your unarmed strikes deal 1d4 + your CON modifier acid damage, and you resist acid. A nonmagical metal weapon that hits you takes a permanent -1 to damage rolls (destroyed at -5). Once per turn, your unarmed strike gives nonmagical metal armor a permanent -1 to AC (destroyed at AC 10).",
+      "subclass": false,
+      "level": null,
+      "when": "",
+      "replaces": "",
+      "tag": ""
+    },
+    {
+      "name": "Adhesive",
+      "kind": "race",
+      "text": "You have advantage on checks made to grapple. You can climb any surface, including upside down.",
+      "subclass": false,
+      "level": null,
+      "when": "",
+      "replaces": "",
+      "tag": ""
+    },
+    {
+      "name": "Dilution",
+      "kind": "race",
+      "text": "If you start your turn in a body of water you take 1d6 necrotic damage. Rain inflicts 1 necrotic damage per turn.",
+      "subclass": false,
+      "level": null,
+      "when": "",
+      "replaces": "",
+      "tag": ""
+    }
   ],
   "trackers": [],
   "casting_ability": "",
