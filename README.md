@@ -34,6 +34,7 @@ A check runs on every push and lists anything that doesn't follow the format bel
 |---|---|---|
 | `name` | `"Lady Vex"` | |
 | `player` | `"Martín"` | your name, always written the same way |
+| `dm` | `"Ana"` | your DM's name: that DM sees the character on the website |
 | `status` | `"alive"` | `alive`, `dead`, `retired` or `benched` |
 | `status_note` | `"Fell to the lich"` | |
 | `class` | `"Wizard"` | your main class |
