@@ -2,6 +2,7 @@
   "_help": "Blood Magic wizard 3, Reptilard (Malbral, homebrew), Haunted One. Scores already include the racial CON +2 and DEX +1. HP uses average rolls (6 + 4 + 4, +3 CON each level). AC 16 is Spiked Scales (13 + Dex), so mage armor adds nothing. Prepared (5): shield, magic missile, chromatic orb, shatter, misty step; find familiar and detect magic are cast as rituals from the spellbook. Burning hands, false life and absorb elements were picked by Claude. Survival comes from both the race and Haunted One, so Stealth replaces the duplicate.",
   "name": "Haisack Brimstone",
   "player": "Martín",
+  "dm": "Argenta",
   "status": "alive",
   "status_note": "",
   "class": "Wizard",
