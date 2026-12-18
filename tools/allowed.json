@@ -220,10 +220,12 @@
   "Human",
   "Human/Variant Human",
   "Human: Variant Human",
+  "Kobold",
   "Lightfoot Halfling",
   "Lotusden Halfling",
   "Metallic Dragonborn",
   "Mountain Dwarf",
+  "Orc",
   "Pallid Elf",
   "Reptilard",
   "Reptilard (People of Malbral)",
@@ -235,8 +237,6 @@
   "Rock Gnome",
   "Satyr",
   "Slime",
-  "Steppe Kobold",
-  "Steppe Orc",
   "Stout Halfling",
   "Tiefling",
   "Tiefling (Bloodline of Asmodeus)",
@@ -386,6 +386,9 @@
    "string"
   ],
   "dm": [
+   "string"
+  ],
+  "world": [
    "string"
   ],
   "status": [
