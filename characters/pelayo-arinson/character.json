@@ -1,0 +1,274 @@
+{
+  "name": "Pelayo Arinson",
+  "player": "",
+  "dm": "Argenta",
+  "world": "",
+  "status": "alive",
+  "status_note": "",
+  "class": "Fighter",
+  "subclass": "Psi Warrior",
+  "level": 8,
+  "classes": [
+    {
+      "class": "Fighter",
+      "level": 8,
+      "subclass": "Psi Warrior"
+    },
+    {
+      "class": "Wizard",
+      "level": 4,
+      "subclass": "Chronurgy Magic"
+    }
+  ],
+  "race": "Tiefling",
+  "background": "Soldier",
+  "alignment": "Lawful Neutral",
+  "xp": "",
+  "scores": {
+    "STR": 11,
+    "DEX": 21,
+    "CON": 13,
+    "INT": 17,
+    "WIS": 11,
+    "CHA": 12
+  },
+  "racial_bonus": {},
+  "skills": {
+    "proficient": [
+      "Athletics",
+      "Intimidation",
+      "Acrobatics",
+      "Perception"
+    ],
+    "expertise": []
+  },
+  "saves": [],
+  "ac": 17,
+  "shield_bonus": "",
+  "init_bonus": 0,
+  "speed": "30 ft.",
+  "hp_max": 79,
+  "senses": "Darkvision 60 ft.",
+  "check_bonus": {},
+  "proficiencies": {
+    "Armor": "All armor, shields",
+    "Weapons": "Simple weapons, martial weapons",
+    "Tools": "Playing Card Set, vehicles (land)",
+    "Languages": "Common, Infernal"
+  },
+  "attacks": [],
+  "features": [
+    {
+      "name": "Hellish Resistance",
+      "kind": "race",
+      "text": "You have resistance to fire damage.",
+      "subclass": false,
+      "level": null,
+      "when": "",
+      "replaces": "",
+      "tag": ""
+    },
+    {
+      "name": "Infernal Legacy",
+      "kind": "race",
+      "text": "You know the thaumaturgy cantrip. When you reach 3rd level, you can cast the hellish rebuke spell as a 2nd-level spell once with this trait and regain the ability to do so when you finish a long rest.",
+      "subclass": false,
+      "level": null,
+      "when": "",
+      "replaces": "",
+      "tag": ""
+    },
+    {
+      "name": "Fighting Style: Archery",
+      "kind": "choice",
+      "text": "+2 to attack rolls with ranged weapons.",
+      "subclass": false,
+      "level": null,
+      "when": "",
+      "replaces": "",
+      "tag": ""
+    },
+    {
+      "name": "Feat: Sharpshooter",
+      "kind": "choice",
+      "text": "Long range doesn't give disadvantage on ranged weapon attacks. Your ranged weapon attacks ignore half and three-quarters cover. Before attacking with a ranged weapon you are proficient with, you can take −5 to the attack roll for +10 damage…",
+      "subclass": false,
+      "level": null,
+      "when": "",
+      "replaces": "",
+      "tag": ""
+    },
+    {
+      "name": "Feat: Piercer",
+      "kind": "choice",
+      "text": "+1 Strength or Dexterity (max 20). Once per turn when you hit with piercing damage, reroll one of the damage dice and use the new roll. On a critical hit with piercing damage, roll one extra damage die.",
+      "subclass": false,
+      "level": null,
+      "when": "",
+      "replaces": "",
+      "tag": ""
+    },
+    {
+      "name": "Feat: Elemental Adept",
+      "kind": "choice",
+      "text": "Picked: Fire. Choose acid, cold, fire, lightning or thunder. Your spells ignore resistance to that damage type. When you roll damage of that type for a spell, treat any 1 on a damage die as a 2. You can take this feat more than once, choosing a new type …",
+      "subclass": false,
+      "level": null,
+      "when": "",
+      "replaces": "",
+      "tag": ""
+    }
+  ],
+  "trackers": [
+    {
+      "name": "Hellish Rebuke (Infernal Legacy)",
+      "uses": 1,
+      "recharge": "Long rest"
+    },
+    {
+      "name": "Darkness (Infernal Legacy)",
+      "uses": 1,
+      "recharge": "Long rest"
+    }
+  ],
+  "wild_shapes": [],
+  "casting_ability": "",
+  "cantrips_known": 4,
+  "spells_known": "",
+  "spells": {
+    "prepared_note": "Prepare 7 a day from your spellbook (starred).",
+    "list": {
+      "0": [
+        {
+          "name": "Thaumaturgy",
+          "prepared": false,
+          "always": false,
+          "ritual": false
+        },
+        {
+          "name": "Control Flames",
+          "prepared": false,
+          "always": false,
+          "ritual": false
+        },
+        {
+          "name": "Fire Bolt",
+          "prepared": false,
+          "always": false,
+          "ritual": false
+        },
+        {
+          "name": "Mage Hand",
+          "prepared": false,
+          "always": false,
+          "ritual": false
+        },
+        {
+          "name": "Message",
+          "prepared": false,
+          "always": false,
+          "ritual": false
+        }
+      ],
+      "1": [
+        {
+          "name": "Hellish Rebuke",
+          "prepared": false,
+          "always": false,
+          "ritual": false
+        },
+        {
+          "name": "Detect Magic",
+          "prepared": true,
+          "always": false,
+          "ritual": true
+        },
+        {
+          "name": "Identify",
+          "prepared": false,
+          "always": false,
+          "ritual": true
+        },
+        {
+          "name": "Magic Missile",
+          "prepared": true,
+          "always": false,
+          "ritual": false
+        },
+        {
+          "name": "Magnify Gravity",
+          "prepared": false,
+          "always": false,
+          "ritual": false
+        },
+        {
+          "name": "Shield",
+          "prepared": true,
+          "always": false,
+          "ritual": false
+        }
+      ],
+      "2": [
+        {
+          "name": "Darkness",
+          "prepared": false,
+          "always": false,
+          "ritual": false
+        },
+        {
+          "name": "Acid Arrow",
+          "prepared": false,
+          "always": false,
+          "ritual": false
+        },
+        {
+          "name": "Continual Flame",
+          "prepared": true,
+          "always": false,
+          "ritual": false
+        },
+        {
+          "name": "Invisibility",
+          "prepared": false,
+          "always": false,
+          "ritual": false
+        },
+        {
+          "name": "Kinetic Jaunt",
+          "prepared": true,
+          "always": false,
+          "ritual": false
+        },
+        {
+          "name": "Mind Spike",
+          "prepared": true,
+          "always": false,
+          "ritual": false
+        },
+        {
+          "name": "Warp Sense",
+          "prepared": false,
+          "always": false,
+          "ritual": false
+        },
+        {
+          "name": "Wristpocket",
+          "prepared": true,
+          "always": false,
+          "ritual": true
+        }
+      ]
+    }
+  },
+  "favored_enemy": "",
+  "favored_terrain": "",
+  "appearance": {
+    "Age": "",
+    "Height": "",
+    "Weight": "",
+    "Eyes": "",
+    "Skin": "",
+    "Hair": ""
+  },
+  "backstory": ""
+}

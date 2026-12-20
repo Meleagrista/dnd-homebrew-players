@@ -1,0 +1,25 @@
+{
+  "coins": {
+    "cp": 0,
+    "sp": 0,
+    "ep": 0,
+    "gp": 10,
+    "pp": 0
+  },
+  "equipment": [
+    "Armor of the Jet Warriors",
+    "The Bannerless Warrior's Crossbows"
+  ],
+  "worn": {
+    "Head": "",
+    "Amulet": "",
+    "Cloak": "",
+    "Armour": "",
+    "Arms": "",
+    "Belt": "",
+    "Ring1": "",
+    "Ring2": "",
+    "Boots": ""
+  },
+  "magic_items": []
+}
