@@ -32,6 +32,7 @@
     "WIS": 10,
     "CHA": 10
   },
+  "racial_bonus": {},
   "skills": {
     "proficient": [
       "[Athletics]"
