@@ -164,12 +164,12 @@ Every key an entry can have, in order. Keys you don't use can be left out.
 |---|---|---|
 | `name` | `"Fey Ancestry"`; choices start with their box: `"Fighting Style: Defense"` | |
 | `kind` | `race`, `racial feat`, `background`, `choice` or `subclass` | |
-| `text` | `"Advantage against being charmed."` (short: the boxes are small) | |
+| `text` | `"Advantage against being charmed."` (the whole text: the sheet shortens it when its box is full) | |
 | `subclass` | `true` for a subclass feature | `false` |
 | `level` | `3`: the level a subclass feature is gained (needed when `subclass` is `true`) | `null` |
 | `when` | `action`, `bonus`, `reaction` or `passive` | `""` |
 | `replaces` | the printed feature it swaps out, e.g. `"Favoured Enemy"` | `""` |
-| `tag` | text for the level circle of a replaced box, e.g. `"W1"` | `""` |
+| `tag` | text for the level circle of a replaced box, e.g. `"W1"`; on a feat or `Ability Score Improvement: …` line, the level-up it came from, e.g. `"Fighter 8"` | `""` |
 
 **Tracker entry** (`trackers`)
 
