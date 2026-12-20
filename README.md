@@ -51,6 +51,7 @@ A check runs on every push and lists anything that doesn't follow the format bel
 | Field | Example | Notes |
 |---|---|---|
 | `scores` | `{"STR": 8, "DEX": 14, "CON": 14, "INT": 16, "WIS": 12, "CHA": 10}` | final scores, race bonuses included |
+| `racial_bonus` | `{"DEX": 2, "CON": 1}` | where the race's increases went (already in `scores`); `"mode": "custom"` when moved to other abilities (Tasha's Customizing Your Origin), `{"mode": "none"}` when not used; `{}` = as written |
 | `skills` | `{"proficient": ["Arcana"], "expertise": []}` | `expertise`: skills with double proficiency (bards from 3rd level, rogues from 1st); list them in `proficient` too |
 | `saves` | `[]` | `[]` = your class's usual saves; or e.g. `["WIS", "CHA"]` |
 | `ac` | `15` | without the shield; `null` = worked out |
