@@ -56,47 +56,7 @@
     "Tools": "Playing Card Set, vehicles (land)",
     "Languages": "Common, Infernal"
   },
-  "attacks": [
-    {
-      "name": "Bannerless Crossbow",
-      "ability": "",
-      "die": "",
-      "type": "",
-      "magic": 2,
-      "proficient": true,
-      "bonus": "+13",
-      "damage": "1d6+7 piercing",
-      "notes": "Far Shot: +1d4 elemental (acid, cold, fire, lightning or thunder) at 30 ft., 2d4 at 60 ft., 3d4 at 90 ft., 3d4 + 1d6 radiant at 100 ft. or more. Range 150/600 ft.; no disadvantage within 5 ft. of an enemy; ignores half and three-quarters cover. Includes Archery.",
-      "kind": "action",
-      "advantage": false
-    },
-    {
-      "name": "Second Crossbow",
-      "ability": "",
-      "die": "",
-      "type": "",
-      "magic": 2,
-      "proficient": true,
-      "bonus": "+13",
-      "damage": "1d6+7 piercing",
-      "notes": "Two Hands, Two Crossbows: after attacking with one crossbow, a bonus action attack with the other (with your ability modifier to damage). Far Shot applies.",
-      "kind": "bonus",
-      "advantage": false
-    },
-    {
-      "name": "Join the Crossbows",
-      "ability": "",
-      "die": "",
-      "type": "",
-      "magic": 2,
-      "proficient": true,
-      "bonus": "+13",
-      "damage": "2d6+9 piercing + 6d4 elemental + 2d6 radiant",
-      "notes": "Action, once per short rest: one attack with advantage; on a hit 2d6 + DEX + 4 piercing, plus 6d4 elemental and 2d6 radiant (Far Shot as if at 100 ft., doubled). The crossbows separate at the end of the turn.",
-      "kind": "action",
-      "advantage": true
-    }
-  ],
+  "attacks": [],
   "features": [
     {
       "name": "Hellish Resistance",
