@@ -87,7 +87,7 @@
       "magic": 2,
       "proficient": true,
       "bonus": "+13 (adv.)",
-      "damage": "2d6+9 pierc. + 6d4 + 2d6 radiant",
+      "damage": "2d6+9 piercing + 6d4 elemental + 2d6 radiant",
       "notes": "Action, once per short rest: one attack with advantage; on a hit 2d6 + DEX + 4 piercing, plus 6d4 elemental and 2d6 radiant (Far Shot as if at 100 ft., doubled). The crossbows separate at the end of the turn."
     }
   ],
