@@ -557,6 +557,12 @@
    ],
    "notes": [
     "string"
+   ],
+   "kind": [
+    "string"
+   ],
+   "advantage": [
+    "boolean"
    ]
   },
   "features": {

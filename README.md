@@ -157,6 +157,8 @@ Every key an entry can have, in order. Keys you don't use can be left out.
 | `bonus` | `"on hit"` | `""` |
 | `damage` | `"+2d8 radiant"` | `""` |
 | `notes` | `"Versatile 1d10"` | `""` |
+| `kind` | `"bonus"` for a bonus action attack (`"action"`, `"reaction"`); shown as a pill on the Actions tab | `""` |
+| `advantage` | `true` when the attack rolls with advantage: `+13*` on the sheet, a pill on the Actions tab | `false` |
 
 **Feature entry** (`features`)
 
