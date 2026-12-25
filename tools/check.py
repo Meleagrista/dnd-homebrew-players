@@ -156,6 +156,9 @@ def check_character(folder, src, errors, warnings, owner=None, base=None):
             warn(f'{label} "{v}" isn\'t in the list; check the spelling')
     if al.get('alignments') and c.get('alignment') and c['alignment'] not in al['alignments']:
         warn(f'alignment "{c["alignment"]}" isn\'t one of the usual nine')
+    pt = str(c.get('party') or '').strip()
+    if pt and src.read(f'parties/{pt}.yaml') is None:
+        err(f'"party" is "{pt}", but there is no parties/{pt}.yaml')
     st = str(c.get('status', 'alive')).lower()
     if st not in STATUSES:
         err(f'"status" must be alive, dead, retired or benched (it is {c.get("status")!r})')
