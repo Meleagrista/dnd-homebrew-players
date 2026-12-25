@@ -2,6 +2,7 @@
   "_help": "Polearm Master + Sentinel + Trip Attack lock. Point buy (27): STR 15, DEX 10, CON 15, INT 8, WIS 13, CHA 10. Race changed from Hobgoblin to Githyanki (+2 STR, +1 INT); the scores were left as they were. Feats: Polearm Master (4), Sentinel (6). Next: Slasher (8). HP uses average rolls.",
   "name": "Gur",
   "player": "Martín",
+  "party": "",
   "status": "benched",
   "status_note": "",
   "class": "Fighter",

@@ -3,6 +3,7 @@
   "name": "Haisack Brimstone",
   "player": "Martín",
   "dm": "Argenta",
+  "party": "",
   "status": "alive",
   "status_note": "",
   "class": "Wizard",
@@ -21,6 +22,7 @@
     "WIS": 13,
     "CHA": 8
   },
+  "racial_bonus": {"CON": 2, "DEX": 1},
   "skills": {
     "proficient": [
       "Arcana",
